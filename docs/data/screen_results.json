@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:29:49+08:00",
+  "generated_at": "2026-12-01T05:43:52+08:00",
   "trade_date": "20261130",
   "prev_trade_date": "20261127",
   "market": {
@@ -177,7 +177,7 @@
       "main_force_src": "券商分點(富邦)",
       "big_holder_pct": 51.13,
       "big_holder_chg": null,
-      "transfer_general_lots": 100.0,
+      "transfer_general_lots": 0.0,
       "contract_liab_k": 1323303.0,
       "capital_k": 717004.0,
       "eps": 9.76,
