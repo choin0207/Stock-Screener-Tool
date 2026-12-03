@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:28:04+08:00",
+  "generated_at": "2026-12-03T18:50:11+08:00",
   "trade_date": "20261203",
   "prev_trade_date": "20261202",
   "market": {
@@ -82,7 +82,7 @@
       "passed": 5,
       "close": 1720.0,
       "change": 125.0,
-      "volume_lots": 3895.0,
+      "volume_lots": 3944.0,
       "vol_hist": [
         [
           "20261202",
@@ -198,7 +198,7 @@
       "passed": 4,
       "close": 1235.0,
       "change": 110.0,
-      "volume_lots": 21093.8,
+      "volume_lots": 21169.8,
       "vol_hist": [
         [
           "20261202",
@@ -546,7 +546,7 @@
       "passed": 4,
       "close": 4200.0,
       "change": 270.0,
-      "volume_lots": 2754.9,
+      "volume_lots": 2759.9,
       "vol_hist": [
         [
           "20261202",
@@ -1822,7 +1822,7 @@
       "passed": 3,
       "close": 3995.0,
       "change": 70.0,
-      "volume_lots": 8888.7,
+      "volume_lots": 8919.7,
       "vol_hist": [
         [
           "20261202",
@@ -6810,7 +6810,7 @@
       "passed": 3,
       "close": 6620.0,
       "change": 240.0,
-      "volume_lots": 2671.6,
+      "volume_lots": 2697.6,
       "vol_hist": [
         [
           "20261202",
@@ -11624,7 +11624,7 @@
       "passed": 4,
       "close": 620.0,
       "change": 40.0,
-      "volume_lots": 31878.2,
+      "volume_lots": 32056.2,
       "vol_hist": [
         [
           "20261202",
@@ -12088,7 +12088,7 @@
       "passed": 4,
       "close": 3045.0,
       "change": 215.0,
-      "volume_lots": 3457.2,
+      "volume_lots": 3464.2,
       "vol_hist": [
         [
           "20261202",
