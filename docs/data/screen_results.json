@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T18:50:11+08:00",
+  "generated_at": "2026-12-03T21:19:26+08:00",
   "trade_date": "20261203",
   "prev_trade_date": "20261202",
   "market": {
     "night_pct": -0.1,
     "night_src": "加權指數開盤跳空（夜盤代理）",
-    "foreign_yi": 363.2,
-    "total_yi": 526.5,
+    "foreign_yi": 343.8,
+    "total_yi": 508.4,
     "tailwind": false
   },
   "results": [
@@ -105,15 +105,15 @@
           5534.6
         ]
       ],
-      "foreign_buy": 2489.4,
-      "foreign_sell": 1662.6,
+      "foreign_buy": 2538.4,
+      "foreign_sell": 1711.6,
       "foreign_net": 826.8,
       "foreign_net_prev": -272.4,
-      "trust_buy": 415.0,
+      "trust_buy": 496.0,
       "trust_sell": 252.0,
-      "trust_net": 163.0,
+      "trust_net": 244.0,
       "trust_net_prev": 322.8,
-      "total_net": 1031.3,
+      "total_net": 1112.3,
       "total_net_prev": -9.7,
       "main_force_net": 6977.0,
       "main_force_src": "券商分點(富邦)",
@@ -221,8 +221,8 @@
           21537.5
         ]
       ],
-      "foreign_buy": 7282.4,
-      "foreign_sell": 4736.5,
+      "foreign_buy": 7358.4,
+      "foreign_sell": 4812.5,
       "foreign_net": 2545.9,
       "foreign_net_prev": 1068.4,
       "trust_buy": 681.0,
@@ -569,8 +569,8 @@
           3443.7
         ]
       ],
-      "foreign_buy": 1071.4,
-      "foreign_sell": 984.0,
+      "foreign_buy": 1076.4,
+      "foreign_sell": 989.0,
       "foreign_net": 87.4,
       "foreign_net_prev": -449.3,
       "trust_buy": 102.0,
@@ -1845,8 +1845,8 @@
           15739.6
         ]
       ],
-      "foreign_buy": 4485.9,
-      "foreign_sell": 4343.1,
+      "foreign_buy": 4516.9,
+      "foreign_sell": 4374.1,
       "foreign_net": 142.8,
       "foreign_net_prev": -1119.9,
       "trust_buy": 119.0,
@@ -6833,8 +6833,8 @@
           1813.8
         ]
       ],
-      "foreign_buy": 781.5,
-      "foreign_sell": 1322.6,
+      "foreign_buy": 807.5,
+      "foreign_sell": 1348.6,
       "foreign_net": -541.1,
       "foreign_net_prev": 201.7,
       "trust_buy": 128.0,
@@ -11647,8 +11647,8 @@
           39813.1
         ]
       ],
-      "foreign_buy": 10170.9,
-      "foreign_sell": 6270.8,
+      "foreign_buy": 10348.9,
+      "foreign_sell": 6448.8,
       "foreign_net": 3900.1,
       "foreign_net_prev": -198.4,
       "trust_buy": 1569.0,
@@ -12111,8 +12111,8 @@
           2640.4
         ]
       ],
-      "foreign_buy": 1616.7,
-      "foreign_sell": 959.2,
+      "foreign_buy": 1623.7,
+      "foreign_sell": 966.2,
       "foreign_net": 657.5,
       "foreign_net_prev": 24.6,
       "trust_buy": 170.0,
