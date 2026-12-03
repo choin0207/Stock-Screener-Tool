@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T15:56:06+08:00",
+ "generated_at": "2026-12-03T20:32:36+08:00",
  "period": {
   "from": "20231204",
-  "to": "20261202",
-  "days": 726
+  "to": "20261203",
+  "days": 727
  },
  "outcome": {
   "n": 10695,
@@ -103,9 +103,9 @@
   {
    "key": "w_inst2",
    "label": "法人合計連2日賣超",
-   "fired": 9629,
+   "fired": 9630,
    "tp": 3696,
-   "fp": 4596,
+   "fp": 4597,
    "late": 1337,
    "drops_total": 5274,
    "precision": 38.4,
@@ -115,9 +115,9 @@
   {
    "key": "w_foreign2",
    "label": "外資連2日賣超",
-   "fired": 9909,
+   "fired": 9910,
    "tp": 3765,
-   "fp": 4837,
+   "fp": 4838,
    "late": 1307,
    "drops_total": 5274,
    "precision": 38.0,
