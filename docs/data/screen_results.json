@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T16:30:30+08:00",
+  "generated_at": "2026-12-16T11:06:07+08:00",
   "trade_date": "20261215",
   "prev_trade_date": "20261214",
   "market": {
-    "night_pct": -1.26,
+    "night_pct": -3.11,
     "night_src": "加權指數開盤跳空（夜盤代理）",
     "foreign_yi": -89.8,
-    "total_yi": -298.4,
+    "total_yi": -283.1,
     "tailwind": false
   },
   "results": [
@@ -55,9 +55,9 @@
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": 33.9,
+      "total_net": 20.9,
       "total_net_prev": -3.3,
-      "main_force_net": 33.9,
+      "main_force_net": 20.9,
       "main_force_src": "以法人合計替代",
       "big_holder_pct": 32.76,
       "big_holder_chg": null,
@@ -110,12 +110,12 @@
       "foreign_net": 282.3,
       "foreign_net_prev": 98.7,
       "trust_buy": 50.0,
-      "trust_sell": 157.3,
-      "trust_net": -107.3,
+      "trust_sell": 172.3,
+      "trust_net": -122.3,
       "trust_net_prev": -123.0,
-      "total_net": 177.8,
+      "total_net": 162.8,
       "total_net_prev": -20.3,
-      "main_force_net": 177.8,
+      "main_force_net": 162.8,
       "main_force_src": "以法人合計替代",
       "big_holder_pct": 56.08,
       "big_holder_chg": null,
@@ -707,6 +707,64 @@
       "score": 89.1
     },
     {
+      "code": "3443",
+      "name": "創意",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 6005.0,
+      "change": 20.0,
+      "volume_lots": 2556.4,
+      "vol_hist": [
+        [
+          "20261214",
+          3200.4
+        ],
+        [
+          "20261211",
+          398.2
+        ],
+        [
+          "20261210",
+          2665.3
+        ],
+        [
+          "20261209",
+          2836.2
+        ],
+        [
+          "20261208",
+          2255.0
+        ]
+      ],
+      "foreign_buy": 1296.2,
+      "foreign_sell": 1101.2,
+      "foreign_net": 195.0,
+      "foreign_net_prev": 280.5,
+      "trust_buy": 94.3,
+      "trust_sell": 14.8,
+      "trust_net": 79.5,
+      "trust_net_prev": 14.1,
+      "total_net": 252.4,
+      "total_net_prev": 274.2,
+      "main_force_net": 252.4,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 52.94,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 15484630.0,
+      "capital_k": 1340119.0,
+      "eps": 16.95,
+      "fin_period": "2026Q3",
+      "score": 88.5
+    },
+    {
       "code": "2376",
       "name": "技嘉",
       "market": "tse",
@@ -765,64 +823,6 @@
       "score": 88.3
     },
     {
-      "code": "3443",
-      "name": "創意",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 6005.0,
-      "change": 20.0,
-      "volume_lots": 2556.4,
-      "vol_hist": [
-        [
-          "20261214",
-          3200.4
-        ],
-        [
-          "20261211",
-          398.2
-        ],
-        [
-          "20261210",
-          2665.3
-        ],
-        [
-          "20261209",
-          2836.2
-        ],
-        [
-          "20261208",
-          2255.0
-        ]
-      ],
-      "foreign_buy": 1268.2,
-      "foreign_sell": 1073.2,
-      "foreign_net": 195.0,
-      "foreign_net_prev": 280.5,
-      "trust_buy": 17.3,
-      "trust_sell": 14.8,
-      "trust_net": 2.5,
-      "trust_net_prev": 14.1,
-      "total_net": 175.4,
-      "total_net_prev": 274.2,
-      "main_force_net": 175.4,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 52.94,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 15484630.0,
-      "capital_k": 1340119.0,
-      "eps": 16.95,
-      "fin_period": "2026Q3",
-      "score": 88.1
-    },
-    {
       "code": "3661",
       "name": "世芯-KY",
       "market": "tse",
@@ -863,13 +863,13 @@
       "foreign_sell": 1907.0,
       "foreign_net": 19.3,
       "foreign_net_prev": 512.1,
-      "trust_buy": 178.8,
+      "trust_buy": 237.8,
       "trust_sell": 152.0,
-      "trust_net": 26.8,
+      "trust_net": 85.8,
       "trust_net_prev": 213.2,
-      "total_net": 59.5,
+      "total_net": 118.5,
       "total_net_prev": 786.9,
-      "main_force_net": 59.5,
+      "main_force_net": 118.5,
       "main_force_src": "以法人合計替代",
       "big_holder_pct": 5.35,
       "big_holder_chg": null,
@@ -878,7 +878,7 @@
       "capital_k": 863496.0,
       "eps": 37.68,
       "fin_period": "2026Q3",
-      "score": 87.4
+      "score": 87.5
     },
     {
       "code": "2404",
@@ -2657,8 +2657,8 @@
           3685.0
         ]
       ],
-      "foreign_buy": 1714.3,
-      "foreign_sell": 2198.6,
+      "foreign_buy": 1764.3,
+      "foreign_sell": 2248.6,
       "foreign_net": -484.3,
       "foreign_net_prev": -1307.0,
       "trust_buy": 38.0,
@@ -3585,17 +3585,17 @@
           8641.3
         ]
       ],
-      "foreign_buy": 2953.4,
-      "foreign_sell": 2958.9,
+      "foreign_buy": 3400.4,
+      "foreign_sell": 3405.9,
       "foreign_net": -5.5,
       "foreign_net_prev": 214.5,
-      "trust_buy": 140.0,
-      "trust_sell": 845.0,
-      "trust_net": -705.0,
+      "trust_buy": 141.0,
+      "trust_sell": 845.3,
+      "trust_net": -704.3,
       "trust_net_prev": -595.0,
-      "total_net": -441.5,
+      "total_net": -440.8,
       "total_net_prev": -5.2,
-      "main_force_net": -441.5,
+      "main_force_net": -440.8,
       "main_force_src": "以法人合計替代",
       "big_holder_pct": 61.31,
       "big_holder_chg": null,
@@ -3705,13 +3705,13 @@
       "foreign_sell": 7139.8,
       "foreign_net": 1328.8,
       "foreign_net_prev": -804.4,
-      "trust_buy": 45.0,
+      "trust_buy": 55.9,
       "trust_sell": 1644.0,
-      "trust_net": -1599.0,
+      "trust_net": -1588.1,
       "trust_net_prev": 95.7,
-      "total_net": -507.2,
+      "total_net": -496.4,
       "total_net_prev": -543.5,
-      "main_force_net": -507.2,
+      "main_force_net": -496.4,
       "main_force_src": "以法人合計替代",
       "big_holder_pct": 72.59,
       "big_holder_chg": null,
@@ -4402,12 +4402,12 @@
       "foreign_net": 1954.5,
       "foreign_net_prev": 4320.2,
       "trust_buy": 105.0,
-      "trust_sell": 1392.0,
-      "trust_net": -1287.0,
+      "trust_sell": 1420.0,
+      "trust_net": -1315.0,
       "trust_net_prev": -949.0,
-      "total_net": 605.9,
+      "total_net": 577.9,
       "total_net_prev": 3483.2,
-      "main_force_net": 605.9,
+      "main_force_net": 577.9,
       "main_force_src": "以法人合計替代",
       "big_holder_pct": 66.93,
       "big_holder_chg": null,
@@ -4416,7 +4416,7 @@
       "capital_k": 16439167.0,
       "eps": 6.36,
       "fin_period": "2026Q3",
-      "score": 37.8
+      "score": 37.7
     },
     {
       "code": "3147",
@@ -5151,8 +5151,8 @@
           1008.5
         ]
       ],
-      "foreign_buy": 440.4,
-      "foreign_sell": 438.9,
+      "foreign_buy": 537.4,
+      "foreign_sell": 535.9,
       "foreign_net": 1.4,
       "foreign_net_prev": 171.4,
       "trust_buy": 10.0,
@@ -6505,64 +6505,6 @@
       "eps": 1.9,
       "fin_period": "2026Q1",
       "score": 16.7
-    },
-    {
-      "code": "7767",
-      "name": "仁大資訊",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 82.9,
-      "change": 7.5,
-      "volume_lots": 9162.0,
-      "vol_hist": [
-        [
-          "20261214",
-          5371.0
-        ],
-        [
-          "20261211",
-          12474.0
-        ],
-        [
-          "20261210",
-          4146.0
-        ],
-        [
-          "20261209",
-          4639.0
-        ],
-        [
-          "20261208",
-          1894.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 119.3,
-      "total_net_prev": 448.4,
-      "main_force_net": 119.3,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 46.44,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 164063.0,
-      "capital_k": 301000.0,
-      "eps": 1.57,
-      "fin_period": "2026Q2",
-      "score": 15.2
     },
     {
       "code": "6464",
@@ -9985,6 +9927,64 @@
       "eps": 0.28,
       "fin_period": "2026Q3",
       "score": 15.5
+    },
+    {
+      "code": "7767",
+      "name": "仁大資訊",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 2,
+      "close": 82.9,
+      "change": 7.5,
+      "volume_lots": 9162.0,
+      "vol_hist": [
+        [
+          "20261214",
+          5371.0
+        ],
+        [
+          "20261211",
+          12474.0
+        ],
+        [
+          "20261210",
+          4146.0
+        ],
+        [
+          "20261209",
+          4639.0
+        ],
+        [
+          "20261208",
+          1894.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 119.3,
+      "total_net_prev": 448.4,
+      "main_force_net": 119.3,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 46.44,
+      "big_holder_chg": null,
+      "transfer_general_lots": 258.0,
+      "contract_liab_k": 164063.0,
+      "capital_k": 301000.0,
+      "eps": 1.57,
+      "fin_period": "2026Q2",
+      "score": 15.2
     },
     {
       "code": "3558",
