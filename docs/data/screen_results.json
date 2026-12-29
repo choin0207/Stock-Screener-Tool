@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:51:20+08:00",
+  "generated_at": "2026-12-30T02:42:00+08:00",
   "trade_date": "20261229",
   "prev_trade_date": "20261228",
   "market": {
@@ -66,7 +66,7 @@
       "capital_k": 1799300.0,
       "eps": 37.33,
       "fin_period": "2026Q3",
-      "score": 83.8
+      "score": 84.4
     },
     {
       "code": "2454",
@@ -124,7 +124,7 @@
       "capital_k": 16049526.0,
       "eps": 17.5,
       "fin_period": "2026Q3",
-      "score": 65.4
+      "score": 63.5
     },
     {
       "code": "6531",
@@ -182,7 +182,7 @@
       "capital_k": 816193.0,
       "eps": 7.21,
       "fin_period": "2026Q3",
-      "score": 59.7
+      "score": 58.4
     },
     {
       "code": "1519",
@@ -240,7 +240,7 @@
       "capital_k": 3474689.0,
       "eps": 4.55,
       "fin_period": "2026Q3",
-      "score": 58.0
+      "score": 57.5
     },
     {
       "code": "6933",
@@ -298,7 +298,7 @@
       "capital_k": 425719.0,
       "eps": 7.16,
       "fin_period": "2026Q3",
-      "score": 87.3
+      "score": 87.5
     },
     {
       "code": "7711",
@@ -356,7 +356,7 @@
       "capital_k": 716959.0,
       "eps": 19.81,
       "fin_period": "2026Q3",
-      "score": 82.1
+      "score": 82.7
     },
     {
       "code": "5209",
@@ -414,7 +414,7 @@
       "capital_k": 304691.0,
       "eps": 6.72,
       "fin_period": "2026Q3",
-      "score": 81.1
+      "score": 81.9
     },
     {
       "code": "2345",
@@ -472,7 +472,7 @@
       "capital_k": 5611179.0,
       "eps": 23.39,
       "fin_period": "2026Q3",
-      "score": 77.4
+      "score": 76.2
     },
     {
       "code": "6515",
@@ -530,7 +530,7 @@
       "capital_k": 364448.0,
       "eps": 18.7,
       "fin_period": "2026Q2",
-      "score": 74.6
+      "score": 73.3
     },
     {
       "code": "6664",
@@ -588,7 +588,7 @@
       "capital_k": 611513.0,
       "eps": 4.42,
       "fin_period": "2026Q3",
-      "score": 64.9
+      "score": 66.6
     },
     {
       "code": "2308",
@@ -646,7 +646,7 @@
       "capital_k": 25975433.0,
       "eps": 9.04,
       "fin_period": "2026Q3",
-      "score": 63.1
+      "score": 61.4
     },
     {
       "code": "3498",
@@ -704,7 +704,7 @@
       "capital_k": 612730.0,
       "eps": 2.75,
       "fin_period": "2026Q3",
-      "score": 57.5
+      "score": 59.3
     },
     {
       "code": "2762",
@@ -762,7 +762,7 @@
       "capital_k": 1125000.0,
       "eps": 1.62,
       "fin_period": "2026Q3",
-      "score": 52.8
+      "score": 53.0
     },
     {
       "code": "6227",
@@ -878,7 +878,7 @@
       "capital_k": 541213.0,
       "eps": 6.27,
       "fin_period": "2026Q3",
-      "score": 49.9
+      "score": 50.1
     },
     {
       "code": "1503",
@@ -936,65 +936,7 @@
       "capital_k": 5209722.0,
       "eps": 1.71,
       "fin_period": "2026Q3",
-      "score": 48.7
-    },
-    {
-      "code": "1472",
-      "name": "三洋實業",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 4,
-      "close": 85.5,
-      "change": -1.8,
-      "volume_lots": 28.0,
-      "vol_hist": [
-        [
-          "20261228",
-          4.0
-        ],
-        [
-          "20261224",
-          35.1
-        ],
-        [
-          "20261223",
-          19.1
-        ],
-        [
-          "20261222",
-          36.1
-        ],
-        [
-          "20261221",
-          3.1
-        ]
-      ],
-      "foreign_buy": 10.0,
-      "foreign_sell": 1.0,
-      "foreign_net": 9.0,
-      "foreign_net_prev": -1.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 9.0,
-      "total_net_prev": -1.0,
-      "main_force_net": 9.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 71.0,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 800922.0,
-      "capital_k": 527648.0,
-      "eps": 2.1,
-      "fin_period": "2026Q3",
-      "score": 43.6
+      "score": 48.6
     },
     {
       "code": "1513",
@@ -1052,7 +994,65 @@
       "capital_k": 5031125.0,
       "eps": 2.61,
       "fin_period": "2026Q3",
-      "score": 43.4
+      "score": 43.9
+    },
+    {
+      "code": "1472",
+      "name": "三洋實業",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 4,
+      "close": 85.5,
+      "change": -1.8,
+      "volume_lots": 28.0,
+      "vol_hist": [
+        [
+          "20261228",
+          4.0
+        ],
+        [
+          "20261224",
+          35.1
+        ],
+        [
+          "20261223",
+          19.1
+        ],
+        [
+          "20261222",
+          36.1
+        ],
+        [
+          "20261221",
+          3.1
+        ]
+      ],
+      "foreign_buy": 10.0,
+      "foreign_sell": 1.0,
+      "foreign_net": 9.0,
+      "foreign_net_prev": -1.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 9.0,
+      "total_net_prev": -1.0,
+      "main_force_net": 9.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 71.0,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 800922.0,
+      "capital_k": 527648.0,
+      "eps": 2.1,
+      "fin_period": "2026Q3",
+      "score": 43.1
     },
     {
       "code": "3563",
@@ -1110,7 +1110,7 @@
       "capital_k": 639608.0,
       "eps": 5.12,
       "fin_period": "2026Q3",
-      "score": 43.4
+      "score": 41.9
     },
     {
       "code": "2912",
@@ -1168,7 +1168,7 @@
       "capital_k": 10396223.0,
       "eps": 2.91,
       "fin_period": "2026Q3",
-      "score": 42.0
+      "score": 41.2
     },
     {
       "code": "2493",
@@ -1226,7 +1226,7 @@
       "capital_k": 1267965.0,
       "eps": 1.78,
       "fin_period": "2026Q3",
-      "score": 41.0
+      "score": 40.5
     },
     {
       "code": "2496",
@@ -1284,7 +1284,7 @@
       "capital_k": 200555.0,
       "eps": 1.67,
       "fin_period": "2026Q3",
-      "score": 40.5
+      "score": 39.9
     },
     {
       "code": "6922",
@@ -1345,64 +1345,6 @@
       "score": 37.6
     },
     {
-      "code": "6438",
-      "name": "迅得",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 4,
-      "close": 125.5,
-      "change": 1.5,
-      "volume_lots": 201.9,
-      "vol_hist": [
-        [
-          "20261228",
-          173.8
-        ],
-        [
-          "20261224",
-          149.8
-        ],
-        [
-          "20261223",
-          604.7
-        ],
-        [
-          "20261222",
-          335.1
-        ],
-        [
-          "20261221",
-          138.7
-        ]
-      ],
-      "foreign_buy": 125.1,
-      "foreign_sell": 43.0,
-      "foreign_net": 82.1,
-      "foreign_net_prev": 7.3,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 85.4,
-      "total_net_prev": 7.3,
-      "main_force_net": 85.4,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 24.35,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 800330.0,
-      "capital_k": 822063.0,
-      "eps": 2.33,
-      "fin_period": "2026Q3",
-      "score": 36.9
-    },
-    {
       "code": "3209",
       "name": "全科",
       "market": "tse",
@@ -1458,7 +1400,65 @@
       "capital_k": 2471608.0,
       "eps": 1.9,
       "fin_period": "2026Q3",
-      "score": 36.8
+      "score": 36.0
+    },
+    {
+      "code": "6438",
+      "name": "迅得",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 4,
+      "close": 125.5,
+      "change": 1.5,
+      "volume_lots": 201.9,
+      "vol_hist": [
+        [
+          "20261228",
+          173.8
+        ],
+        [
+          "20261224",
+          149.8
+        ],
+        [
+          "20261223",
+          604.7
+        ],
+        [
+          "20261222",
+          335.1
+        ],
+        [
+          "20261221",
+          138.7
+        ]
+      ],
+      "foreign_buy": 125.1,
+      "foreign_sell": 43.0,
+      "foreign_net": 82.1,
+      "foreign_net_prev": 7.3,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 85.4,
+      "total_net_prev": 7.3,
+      "main_force_net": 85.4,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 24.35,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 800330.0,
+      "capital_k": 822063.0,
+      "eps": 2.33,
+      "fin_period": "2026Q3",
+      "score": 36.0
     },
     {
       "code": "5403",
@@ -1516,7 +1516,7 @@
       "capital_k": 780897.0,
       "eps": 2.19,
       "fin_period": "2026Q3",
-      "score": 33.3
+      "score": 33.0
     },
     {
       "code": "3213",
@@ -1574,7 +1574,7 @@
       "capital_k": 586855.0,
       "eps": 3.93,
       "fin_period": "2026Q3",
-      "score": 32.5
+      "score": 32.2
     },
     {
       "code": "4946",
@@ -1632,7 +1632,7 @@
       "capital_k": 88528.0,
       "eps": 2.33,
       "fin_period": "2026Q3",
-      "score": 29.6
+      "score": 29.0
     },
     {
       "code": "5483",
@@ -1748,7 +1748,7 @@
       "capital_k": 1173004.0,
       "eps": 2.58,
       "fin_period": "2026Q3",
-      "score": 22.4
+      "score": 22.3
     },
     {
       "code": "6944",
@@ -1864,7 +1864,7 @@
       "capital_k": 620405.0,
       "eps": 12.86,
       "fin_period": "2026Q3",
-      "score": 89.1
+      "score": 90.4
     },
     {
       "code": "3443",
@@ -1922,7 +1922,7 @@
       "capital_k": 1340119.0,
       "eps": 16.95,
       "fin_period": "2026Q3",
-      "score": 88.8
+      "score": 90.1
     },
     {
       "code": "6139",
@@ -1980,7 +1980,7 @@
       "capital_k": 2355757.0,
       "eps": 15.33,
       "fin_period": "2026Q3",
-      "score": 88.3
+      "score": 89.7
     },
     {
       "code": "2376",
@@ -2038,7 +2038,7 @@
       "capital_k": 6698889.0,
       "eps": 12.8,
       "fin_period": "2026Q3",
-      "score": 88.0
+      "score": 89.4
     },
     {
       "code": "6223",
@@ -2096,7 +2096,7 @@
       "capital_k": 979813.0,
       "eps": 19.18,
       "fin_period": "2026Q3",
-      "score": 87.6
+      "score": 89.0
     },
     {
       "code": "2404",
@@ -2154,7 +2154,7 @@
       "capital_k": 1905867.0,
       "eps": 24.19,
       "fin_period": "2026Q3",
-      "score": 87.5
+      "score": 89.0
     },
     {
       "code": "3131",
@@ -2212,7 +2212,7 @@
       "capital_k": 304136.0,
       "eps": 13.39,
       "fin_period": "2026Q3",
-      "score": 87.3
+      "score": 88.8
     },
     {
       "code": "3661",
@@ -2270,7 +2270,7 @@
       "capital_k": 863496.0,
       "eps": 37.68,
       "fin_period": "2026Q3",
-      "score": 82.3
+      "score": 84.4
     },
     {
       "code": "7822",
@@ -2328,65 +2328,7 @@
       "capital_k": 455608.0,
       "eps": 6.23,
       "fin_period": "2026Q3",
-      "score": 82.0
-    },
-    {
-      "code": "2357",
-      "name": "華碩",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 808.0,
-      "change": 29.0,
-      "volume_lots": 1909.8,
-      "vol_hist": [
-        [
-          "20261228",
-          1563.5
-        ],
-        [
-          "20261224",
-          1850.8
-        ],
-        [
-          "20261223",
-          2407.3
-        ],
-        [
-          "20261222",
-          3032.9
-        ],
-        [
-          "20261221",
-          3482.6
-        ]
-      ],
-      "foreign_buy": 805.4,
-      "foreign_sell": 910.2,
-      "foreign_net": -104.8,
-      "foreign_net_prev": -468.1,
-      "trust_buy": 809.8,
-      "trust_sell": 2.3,
-      "trust_net": 807.5,
-      "trust_net_prev": 715.2,
-      "total_net": 716.5,
-      "total_net_prev": 286.9,
-      "main_force_net": 716.5,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 64.91,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 16939517.0,
-      "capital_k": 7427603.0,
-      "eps": 29.13,
-      "fin_period": "2026Q3",
-      "score": 80.4
+      "score": 82.3
     },
     {
       "code": "6414",
@@ -2444,7 +2386,65 @@
       "capital_k": 1571477.0,
       "eps": 7.81,
       "fin_period": "2026Q3",
-      "score": 79.7
+      "score": 81.1
+    },
+    {
+      "code": "2357",
+      "name": "華碩",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 808.0,
+      "change": 29.0,
+      "volume_lots": 1909.8,
+      "vol_hist": [
+        [
+          "20261228",
+          1563.5
+        ],
+        [
+          "20261224",
+          1850.8
+        ],
+        [
+          "20261223",
+          2407.3
+        ],
+        [
+          "20261222",
+          3032.9
+        ],
+        [
+          "20261221",
+          3482.6
+        ]
+      ],
+      "foreign_buy": 805.4,
+      "foreign_sell": 910.2,
+      "foreign_net": -104.8,
+      "foreign_net_prev": -468.1,
+      "trust_buy": 809.8,
+      "trust_sell": 2.3,
+      "trust_net": 807.5,
+      "trust_net_prev": 715.2,
+      "total_net": 716.5,
+      "total_net_prev": 286.9,
+      "main_force_net": 716.5,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 64.91,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 16939517.0,
+      "capital_k": 7427603.0,
+      "eps": 29.13,
+      "fin_period": "2026Q3",
+      "score": 81.0
     },
     {
       "code": "3036",
@@ -2502,65 +2502,7 @@
       "capital_k": 13465629.0,
       "eps": 7.97,
       "fin_period": "2026Q3",
-      "score": 78.5
-    },
-    {
-      "code": "5434",
-      "name": "崇越",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 417.5,
-      "change": 2.5,
-      "volume_lots": 2154.7,
-      "vol_hist": [
-        [
-          "20261228",
-          1853.5
-        ],
-        [
-          "20261224",
-          1365.8
-        ],
-        [
-          "20261223",
-          997.5
-        ],
-        [
-          "20261222",
-          508.9
-        ],
-        [
-          "20261221",
-          733.2
-        ]
-      ],
-      "foreign_buy": 1551.3,
-      "foreign_sell": 460.9,
-      "foreign_net": 1090.4,
-      "foreign_net_prev": 1012.9,
-      "trust_buy": 156.0,
-      "trust_sell": 1035.0,
-      "trust_net": -879.0,
-      "trust_net_prev": -925.0,
-      "total_net": 212.8,
-      "total_net_prev": 88.4,
-      "main_force_net": 212.8,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 40.83,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 4033821.0,
-      "capital_k": 1940080.0,
-      "eps": 10.39,
-      "fin_period": "2026Q3",
-      "score": 77.3
+      "score": 80.2
     },
     {
       "code": "7751",
@@ -2618,11 +2560,11 @@
       "capital_k": 268886.0,
       "eps": 7.64,
       "fin_period": "2026Q3",
-      "score": 76.2
+      "score": 78.0
     },
     {
-      "code": "2727",
-      "name": "王品",
+      "code": "5434",
+      "name": "崇越",
       "market": "tse",
       "conds": {
         "c1": false,
@@ -2632,51 +2574,51 @@
         "c5": true
       },
       "passed": 3,
-      "close": 224.5,
+      "close": 417.5,
       "change": 2.5,
-      "volume_lots": 231.2,
+      "volume_lots": 2154.7,
       "vol_hist": [
         [
           "20261228",
-          128.0
+          1853.5
         ],
         [
           "20261224",
-          101.8
+          1365.8
         ],
         [
           "20261223",
-          139.2
+          997.5
         ],
         [
           "20261222",
-          82.4
+          508.9
         ],
         [
           "20261221",
-          169.4
+          733.2
         ]
       ],
-      "foreign_buy": 36.1,
-      "foreign_sell": 142.4,
-      "foreign_net": -106.4,
-      "foreign_net_prev": -46.2,
-      "trust_buy": 118.0,
-      "trust_sell": 0.0,
-      "trust_net": 118.0,
-      "trust_net_prev": 0.0,
-      "total_net": 16.6,
-      "total_net_prev": -46.2,
-      "main_force_net": 16.6,
+      "foreign_buy": 1551.3,
+      "foreign_sell": 460.9,
+      "foreign_net": 1090.4,
+      "foreign_net_prev": 1012.9,
+      "trust_buy": 156.0,
+      "trust_sell": 1035.0,
+      "trust_net": -879.0,
+      "trust_net_prev": -925.0,
+      "total_net": 212.8,
+      "total_net_prev": 88.4,
+      "main_force_net": 212.8,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 14.69,
+      "big_holder_pct": 40.83,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 3371170.0,
-      "capital_k": 829401.0,
-      "eps": 4.46,
+      "contract_liab_k": 4033821.0,
+      "capital_k": 1940080.0,
+      "eps": 10.39,
       "fin_period": "2026Q3",
-      "score": 75.2
+      "score": 77.7
     },
     {
       "code": "2382",
@@ -2734,7 +2676,65 @@
       "capital_k": 41076274.0,
       "eps": 7.08,
       "fin_period": "2026Q3",
-      "score": 74.1
+      "score": 75.8
+    },
+    {
+      "code": "2727",
+      "name": "王品",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 224.5,
+      "change": 2.5,
+      "volume_lots": 231.2,
+      "vol_hist": [
+        [
+          "20261228",
+          128.0
+        ],
+        [
+          "20261224",
+          101.8
+        ],
+        [
+          "20261223",
+          139.2
+        ],
+        [
+          "20261222",
+          82.4
+        ],
+        [
+          "20261221",
+          169.4
+        ]
+      ],
+      "foreign_buy": 36.1,
+      "foreign_sell": 142.4,
+      "foreign_net": -106.4,
+      "foreign_net_prev": -46.2,
+      "trust_buy": 118.0,
+      "trust_sell": 0.0,
+      "trust_net": 118.0,
+      "trust_net_prev": 0.0,
+      "total_net": 16.6,
+      "total_net_prev": -46.2,
+      "main_force_net": 16.6,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 14.69,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 3371170.0,
+      "capital_k": 829401.0,
+      "eps": 4.46,
+      "fin_period": "2026Q3",
+      "score": 75.6
     },
     {
       "code": "6811",
@@ -2792,123 +2792,7 @@
       "capital_k": 414490.0,
       "eps": 4.68,
       "fin_period": "2026Q3",
-      "score": 72.0
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 1640.0,
-      "change": 55.0,
-      "volume_lots": 2348.9,
-      "vol_hist": [
-        [
-          "20261228",
-          2862.7
-        ],
-        [
-          "20261224",
-          7035.0
-        ],
-        [
-          "20261223",
-          6675.2
-        ],
-        [
-          "20261222",
-          6582.7
-        ],
-        [
-          "20261221",
-          8217.2
-        ]
-      ],
-      "foreign_buy": 832.6,
-      "foreign_sell": 1113.1,
-      "foreign_net": -280.5,
-      "foreign_net_prev": -453.0,
-      "trust_buy": 704.4,
-      "trust_sell": 17.0,
-      "trust_net": 687.4,
-      "trust_net_prev": 447.4,
-      "total_net": 355.0,
-      "total_net_prev": -256.9,
-      "main_force_net": 355.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 64.34,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 5690924.0,
-      "capital_k": 5843370.0,
-      "eps": 41.46,
-      "fin_period": "2026Q3",
-      "score": 71.3
-    },
-    {
-      "code": "2731",
-      "name": "雄獅",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 132.5,
-      "change": 2.0,
-      "volume_lots": 103.1,
-      "vol_hist": [
-        [
-          "20261228",
-          153.3
-        ],
-        [
-          "20261224",
-          120.9
-        ],
-        [
-          "20261223",
-          139.2
-        ],
-        [
-          "20261222",
-          123.4
-        ],
-        [
-          "20261221",
-          146.6
-        ]
-      ],
-      "foreign_buy": 57.4,
-      "foreign_sell": 22.0,
-      "foreign_net": 35.4,
-      "foreign_net_prev": 4.8,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": -50.0,
-      "total_net": 28.4,
-      "total_net_prev": -45.2,
-      "main_force_net": 28.4,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 35.15,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 4040756.0,
-      "capital_k": 932777.0,
-      "eps": 3.06,
-      "fin_period": "2026Q3",
-      "score": 68.9
+      "score": 72.9
     },
     {
       "code": "3583",
@@ -2966,7 +2850,7 @@
       "capital_k": 838587.0,
       "eps": 5.24,
       "fin_period": "2026Q3",
-      "score": 68.6
+      "score": 70.1
     },
     {
       "code": "8096",
@@ -3024,7 +2908,123 @@
       "capital_k": 1493431.0,
       "eps": 5.2,
       "fin_period": "2026Q3",
-      "score": 68.3
+      "score": 69.9
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 1640.0,
+      "change": 55.0,
+      "volume_lots": 2348.9,
+      "vol_hist": [
+        [
+          "20261228",
+          2862.7
+        ],
+        [
+          "20261224",
+          7035.0
+        ],
+        [
+          "20261223",
+          6675.2
+        ],
+        [
+          "20261222",
+          6582.7
+        ],
+        [
+          "20261221",
+          8217.2
+        ]
+      ],
+      "foreign_buy": 832.6,
+      "foreign_sell": 1113.1,
+      "foreign_net": -280.5,
+      "foreign_net_prev": -453.0,
+      "trust_buy": 704.4,
+      "trust_sell": 17.0,
+      "trust_net": 687.4,
+      "trust_net_prev": 447.4,
+      "total_net": 355.0,
+      "total_net_prev": -256.9,
+      "main_force_net": 355.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 64.34,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 5690924.0,
+      "capital_k": 5843370.0,
+      "eps": 41.46,
+      "fin_period": "2026Q3",
+      "score": 69.7
+    },
+    {
+      "code": "2731",
+      "name": "雄獅",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 132.5,
+      "change": 2.0,
+      "volume_lots": 103.1,
+      "vol_hist": [
+        [
+          "20261228",
+          153.3
+        ],
+        [
+          "20261224",
+          120.9
+        ],
+        [
+          "20261223",
+          139.2
+        ],
+        [
+          "20261222",
+          123.4
+        ],
+        [
+          "20261221",
+          146.6
+        ]
+      ],
+      "foreign_buy": 57.4,
+      "foreign_sell": 22.0,
+      "foreign_net": 35.4,
+      "foreign_net_prev": 4.8,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": -50.0,
+      "total_net": 28.4,
+      "total_net_prev": -45.2,
+      "main_force_net": 28.4,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 35.15,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 4040756.0,
+      "capital_k": 932777.0,
+      "eps": 3.06,
+      "fin_period": "2026Q3",
+      "score": 69.5
     },
     {
       "code": "6691",
@@ -3082,65 +3082,7 @@
       "capital_k": 1335469.0,
       "eps": 13.16,
       "fin_period": "2026Q3",
-      "score": 67.9
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 261.0,
-      "change": 5.5,
-      "volume_lots": 4215.6,
-      "vol_hist": [
-        [
-          "20261228",
-          4922.4
-        ],
-        [
-          "20261224",
-          4867.4
-        ],
-        [
-          "20261223",
-          5439.4
-        ],
-        [
-          "20261222",
-          5615.9
-        ],
-        [
-          "20261221",
-          10920.1
-        ]
-      ],
-      "foreign_buy": 2042.9,
-      "foreign_sell": 2355.7,
-      "foreign_net": -312.8,
-      "foreign_net_prev": -2167.8,
-      "trust_buy": 1048.8,
-      "trust_sell": 49.7,
-      "trust_net": 999.1,
-      "trust_net_prev": 1378.0,
-      "total_net": 821.7,
-      "total_net_prev": -683.0,
-      "main_force_net": 821.7,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 72.4,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 14856297.0,
-      "capital_k": 21650430.0,
-      "eps": 21.53,
-      "fin_period": "2026Q3",
-      "score": 67.2
+      "score": 68.3
     },
     {
       "code": "6196",
@@ -3198,123 +3140,7 @@
       "capital_k": 2203295.0,
       "eps": 5.26,
       "fin_period": "2026Q3",
-      "score": 66.1
-    },
-    {
-      "code": "6667",
-      "name": "信紘科",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 252.0,
-      "change": -1.0,
-      "volume_lots": 151.0,
-      "vol_hist": [
-        [
-          "20261228",
-          232.0
-        ],
-        [
-          "20261224",
-          143.0
-        ],
-        [
-          "20261223",
-          193.0
-        ],
-        [
-          "20261222",
-          221.0
-        ],
-        [
-          "20261221",
-          174.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 31.5,
-      "total_net_prev": 66.0,
-      "main_force_net": 31.5,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 47.15,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 1064336.0,
-      "capital_k": 534789.0,
-      "eps": 8.2,
-      "fin_period": "2026Q3",
-      "score": 65.3
-    },
-    {
-      "code": "3167",
-      "name": "大量",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 497.5,
-      "change": 30.5,
-      "volume_lots": 3311.1,
-      "vol_hist": [
-        [
-          "20261228",
-          2839.2
-        ],
-        [
-          "20261224",
-          3493.1
-        ],
-        [
-          "20261223",
-          3295.4
-        ],
-        [
-          "20261222",
-          4325.6
-        ],
-        [
-          "20261221",
-          3713.4
-        ]
-      ],
-      "foreign_buy": 1034.2,
-      "foreign_sell": 1202.0,
-      "foreign_net": -167.8,
-      "foreign_net_prev": 422.2,
-      "trust_buy": 0.0,
-      "trust_sell": 10.0,
-      "trust_net": -10.0,
-      "trust_net_prev": -155.0,
-      "total_net": -180.9,
-      "total_net_prev": 266.1,
-      "main_force_net": -180.9,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 37.27,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 1375568.0,
-      "capital_k": 914454.0,
-      "eps": 9.94,
-      "fin_period": "2026Q3",
-      "score": 65.0
+      "score": 67.9
     },
     {
       "code": "3130",
@@ -3372,7 +3198,181 @@
       "capital_k": 331907.0,
       "eps": 5.0,
       "fin_period": "2026Q3",
-      "score": 64.9
+      "score": 66.8
+    },
+    {
+      "code": "6667",
+      "name": "信紘科",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 252.0,
+      "change": -1.0,
+      "volume_lots": 151.0,
+      "vol_hist": [
+        [
+          "20261228",
+          232.0
+        ],
+        [
+          "20261224",
+          143.0
+        ],
+        [
+          "20261223",
+          193.0
+        ],
+        [
+          "20261222",
+          221.0
+        ],
+        [
+          "20261221",
+          174.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 31.5,
+      "total_net_prev": 66.0,
+      "main_force_net": 31.5,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 47.15,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 1064336.0,
+      "capital_k": 534789.0,
+      "eps": 8.2,
+      "fin_period": "2026Q3",
+      "score": 66.2
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 261.0,
+      "change": 5.5,
+      "volume_lots": 4215.6,
+      "vol_hist": [
+        [
+          "20261228",
+          4922.4
+        ],
+        [
+          "20261224",
+          4867.4
+        ],
+        [
+          "20261223",
+          5439.4
+        ],
+        [
+          "20261222",
+          5615.9
+        ],
+        [
+          "20261221",
+          10920.1
+        ]
+      ],
+      "foreign_buy": 2042.9,
+      "foreign_sell": 2355.7,
+      "foreign_net": -312.8,
+      "foreign_net_prev": -2167.8,
+      "trust_buy": 1048.8,
+      "trust_sell": 49.7,
+      "trust_net": 999.1,
+      "trust_net_prev": 1378.0,
+      "total_net": 821.7,
+      "total_net_prev": -683.0,
+      "main_force_net": 821.7,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 72.4,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 14856297.0,
+      "capital_k": 21650430.0,
+      "eps": 21.53,
+      "fin_period": "2026Q3",
+      "score": 65.4
+    },
+    {
+      "code": "3167",
+      "name": "大量",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 497.5,
+      "change": 30.5,
+      "volume_lots": 3311.1,
+      "vol_hist": [
+        [
+          "20261228",
+          2839.2
+        ],
+        [
+          "20261224",
+          3493.1
+        ],
+        [
+          "20261223",
+          3295.4
+        ],
+        [
+          "20261222",
+          4325.6
+        ],
+        [
+          "20261221",
+          3713.4
+        ]
+      ],
+      "foreign_buy": 1034.2,
+      "foreign_sell": 1202.0,
+      "foreign_net": -167.8,
+      "foreign_net_prev": 422.2,
+      "trust_buy": 0.0,
+      "trust_sell": 10.0,
+      "trust_net": -10.0,
+      "trust_net_prev": -155.0,
+      "total_net": -180.9,
+      "total_net_prev": 266.1,
+      "main_force_net": -180.9,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 37.27,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 1375568.0,
+      "capital_k": 914454.0,
+      "eps": 9.94,
+      "fin_period": "2026Q3",
+      "score": 65.4
     },
     {
       "code": "3709",
@@ -3430,7 +3430,7 @@
       "capital_k": 1455695.0,
       "eps": 3.96,
       "fin_period": "2026Q3",
-      "score": 62.1
+      "score": 63.9
     },
     {
       "code": "6613",
@@ -3488,7 +3488,7 @@
       "capital_k": 389007.0,
       "eps": 5.99,
       "fin_period": "2026Q3",
-      "score": 59.5
+      "score": 60.8
     },
     {
       "code": "6727",
@@ -3546,7 +3546,7 @@
       "capital_k": 268842.0,
       "eps": 4.06,
       "fin_period": "2026Q3",
-      "score": 58.1
+      "score": 60.4
     },
     {
       "code": "5292",
@@ -3604,123 +3604,7 @@
       "capital_k": 463188.0,
       "eps": 3.25,
       "fin_period": "2026Q3",
-      "score": 57.1
-    },
-    {
-      "code": "7792",
-      "name": "安葆",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 231.0,
-      "change": 12.5,
-      "volume_lots": 162.0,
-      "vol_hist": [
-        [
-          "20261228",
-          144.0
-        ],
-        [
-          "20261224",
-          141.0
-        ],
-        [
-          "20261223",
-          377.0
-        ],
-        [
-          "20261222",
-          387.0
-        ],
-        [
-          "20261221",
-          987.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 44.6,
-      "total_net_prev": -18.8,
-      "main_force_net": 44.6,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 61.82,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 1129074.0,
-      "capital_k": 466620.0,
-      "eps": 3.16,
-      "fin_period": "2026Q3",
-      "score": 56.9
-    },
-    {
-      "code": "8299",
-      "name": "群聯",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 1785.0,
-      "change": 135.0,
-      "volume_lots": 4530.0,
-      "vol_hist": [
-        [
-          "20261228",
-          3591.0
-        ],
-        [
-          "20261224",
-          1965.0
-        ],
-        [
-          "20261223",
-          2204.0
-        ],
-        [
-          "20261222",
-          4126.0
-        ],
-        [
-          "20261221",
-          2459.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 1352.2,
-      "total_net_prev": 796.6,
-      "main_force_net": 1352.2,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 30.55,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 1543665.0,
-      "capital_k": 2214393.0,
-      "eps": 138.0,
-      "fin_period": "2026Q3",
-      "score": 56.1
+      "score": 59.1
     },
     {
       "code": "5455",
@@ -3778,7 +3662,65 @@
       "capital_k": 655018.0,
       "eps": 3.9,
       "fin_period": "2026Q3",
-      "score": 56.1
+      "score": 57.9
+    },
+    {
+      "code": "7792",
+      "name": "安葆",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 231.0,
+      "change": 12.5,
+      "volume_lots": 162.0,
+      "vol_hist": [
+        [
+          "20261228",
+          144.0
+        ],
+        [
+          "20261224",
+          141.0
+        ],
+        [
+          "20261223",
+          377.0
+        ],
+        [
+          "20261222",
+          387.0
+        ],
+        [
+          "20261221",
+          987.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 44.6,
+      "total_net_prev": -18.8,
+      "main_force_net": 44.6,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 61.82,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 1129074.0,
+      "capital_k": 466620.0,
+      "eps": 3.16,
+      "fin_period": "2026Q3",
+      "score": 57.5
     },
     {
       "code": "2480",
@@ -3836,7 +3778,7 @@
       "capital_k": 1063603.0,
       "eps": 2.28,
       "fin_period": "2026Q3",
-      "score": 55.4
+      "score": 57.2
     },
     {
       "code": "6192",
@@ -3894,12 +3836,12 @@
       "capital_k": 961558.0,
       "eps": 2.35,
       "fin_period": "2026Q3",
-      "score": 55.2
+      "score": 57.0
     },
     {
-      "code": "3515",
-      "name": "華擎",
-      "market": "tse",
+      "code": "8299",
+      "name": "群聯",
+      "market": "otc",
       "conds": {
         "c1": false,
         "c2": false,
@@ -3908,51 +3850,51 @@
         "c5": true
       },
       "passed": 3,
-      "close": 188.5,
-      "change": 5.5,
-      "volume_lots": 310.7,
+      "close": 1785.0,
+      "change": 135.0,
+      "volume_lots": 4530.0,
       "vol_hist": [
         [
           "20261228",
-          222.8
+          3591.0
         ],
         [
           "20261224",
-          116.1
+          1965.0
         ],
         [
           "20261223",
-          188.7
+          2204.0
         ],
         [
           "20261222",
-          176.7
+          4126.0
         ],
         [
           "20261221",
-          204.5
+          2459.0
         ]
       ],
-      "foreign_buy": 131.2,
-      "foreign_sell": 84.2,
-      "foreign_net": 46.9,
-      "foreign_net_prev": 51.1,
-      "trust_buy": 3.5,
-      "trust_sell": 1.0,
-      "trust_net": 2.5,
-      "trust_net_prev": 12.5,
-      "total_net": 52.3,
-      "total_net_prev": 63.6,
-      "main_force_net": 52.3,
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 1352.2,
+      "total_net_prev": 796.6,
+      "main_force_net": 1352.2,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 60.83,
+      "big_holder_pct": 30.55,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 2040320.0,
-      "capital_k": 1235198.0,
-      "eps": 6.54,
+      "contract_liab_k": 1543665.0,
+      "capital_k": 2214393.0,
+      "eps": 138.0,
       "fin_period": "2026Q3",
-      "score": 53.7
+      "score": 55.7
     },
     {
       "code": "9933",
@@ -4010,7 +3952,65 @@
       "capital_k": 9617962.0,
       "eps": 2.17,
       "fin_period": "2026Q3",
-      "score": 52.6
+      "score": 54.7
+    },
+    {
+      "code": "3515",
+      "name": "華擎",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 188.5,
+      "change": 5.5,
+      "volume_lots": 310.7,
+      "vol_hist": [
+        [
+          "20261228",
+          222.8
+        ],
+        [
+          "20261224",
+          116.1
+        ],
+        [
+          "20261223",
+          188.7
+        ],
+        [
+          "20261222",
+          176.7
+        ],
+        [
+          "20261221",
+          204.5
+        ]
+      ],
+      "foreign_buy": 131.2,
+      "foreign_sell": 84.2,
+      "foreign_net": 46.9,
+      "foreign_net_prev": 51.1,
+      "trust_buy": 3.5,
+      "trust_sell": 1.0,
+      "trust_net": 2.5,
+      "trust_net_prev": 12.5,
+      "total_net": 52.3,
+      "total_net_prev": 63.6,
+      "main_force_net": 52.3,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 60.83,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 2040320.0,
+      "capital_k": 1235198.0,
+      "eps": 6.54,
+      "fin_period": "2026Q3",
+      "score": 54.3
     },
     {
       "code": "3596",
@@ -4068,7 +4068,7 @@
       "capital_k": 2203543.0,
       "eps": 3.46,
       "fin_period": "2026Q3",
-      "score": 51.9
+      "score": 53.3
     },
     {
       "code": "2247",
@@ -4126,65 +4126,7 @@
       "capital_k": 807109.0,
       "eps": 4.07,
       "fin_period": "2026Q3",
-      "score": 51.6
-    },
-    {
-      "code": "6903",
-      "name": "巨漢",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 227.5,
-      "change": 6.5,
-      "volume_lots": 58.0,
-      "vol_hist": [
-        [
-          "20261228",
-          87.0
-        ],
-        [
-          "20261224",
-          96.0
-        ],
-        [
-          "20261223",
-          86.0
-        ],
-        [
-          "20261222",
-          103.0
-        ],
-        [
-          "20261221",
-          80.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 3.1,
-      "total_net_prev": 6.9,
-      "main_force_net": 3.1,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 65.5,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 962192.0,
-      "capital_k": 666760.0,
-      "eps": 6.78,
-      "fin_period": "2026Q3",
-      "score": 51.2
+      "score": 53.1
     },
     {
       "code": "2467",
@@ -4242,7 +4184,7 @@
       "capital_k": 1618198.0,
       "eps": 3.51,
       "fin_period": "2026Q3",
-      "score": 51.1
+      "score": 52.4
     },
     {
       "code": "6462",
@@ -4300,7 +4242,65 @@
       "capital_k": 912508.0,
       "eps": -4.62,
       "fin_period": "2026Q3",
-      "score": 51.0
+      "score": 52.3
+    },
+    {
+      "code": "6903",
+      "name": "巨漢",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 227.5,
+      "change": 6.5,
+      "volume_lots": 58.0,
+      "vol_hist": [
+        [
+          "20261228",
+          87.0
+        ],
+        [
+          "20261224",
+          96.0
+        ],
+        [
+          "20261223",
+          86.0
+        ],
+        [
+          "20261222",
+          103.0
+        ],
+        [
+          "20261221",
+          80.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 3.1,
+      "total_net_prev": 6.9,
+      "main_force_net": 3.1,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 65.5,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 962192.0,
+      "capital_k": 666760.0,
+      "eps": 6.78,
+      "fin_period": "2026Q3",
+      "score": 51.7
     },
     {
       "code": "2745",
@@ -4358,7 +4358,7 @@
       "capital_k": 338085.0,
       "eps": 2.63,
       "fin_period": "2026Q3",
-      "score": 45.0
+      "score": 46.5
     },
     {
       "code": "6752",
@@ -4416,7 +4416,7 @@
       "capital_k": 382584.0,
       "eps": 2.01,
       "fin_period": "2026Q3",
-      "score": 44.4
+      "score": 44.7
     },
     {
       "code": "3037",
@@ -4474,123 +4474,7 @@
       "capital_k": 16439167.0,
       "eps": 6.36,
       "fin_period": "2026Q3",
-      "score": 43.5
-    },
-    {
-      "code": "4770",
-      "name": "上品",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 248.5,
-      "change": 8.5,
-      "volume_lots": 187.2,
-      "vol_hist": [
-        [
-          "20261228",
-          118.3
-        ],
-        [
-          "20261224",
-          100.8
-        ],
-        [
-          "20261223",
-          176.6
-        ],
-        [
-          "20261222",
-          138.8
-        ],
-        [
-          "20261221",
-          225.5
-        ]
-      ],
-      "foreign_buy": 113.1,
-      "foreign_sell": 70.2,
-      "foreign_net": 42.9,
-      "foreign_net_prev": -2.9,
-      "trust_buy": 0.0,
-      "trust_sell": 34.0,
-      "trust_net": -34.0,
-      "trust_net_prev": 0.0,
-      "total_net": 9.9,
-      "total_net_prev": -7.9,
-      "main_force_net": 9.9,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 61.98,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 650620.0,
-      "capital_k": 799760.0,
-      "eps": 4.27,
-      "fin_period": "2026Q3",
       "score": 43.4
-    },
-    {
-      "code": "3023",
-      "name": "信邦",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 323.5,
-      "change": 14.5,
-      "volume_lots": 5601.1,
-      "vol_hist": [
-        [
-          "20261228",
-          3803.3
-        ],
-        [
-          "20261224",
-          6142.7
-        ],
-        [
-          "20261223",
-          5808.1
-        ],
-        [
-          "20261222",
-          2876.7
-        ],
-        [
-          "20261221",
-          929.0
-        ]
-      ],
-      "foreign_buy": 2434.4,
-      "foreign_sell": 1579.1,
-      "foreign_net": 855.3,
-      "foreign_net_prev": 820.3,
-      "trust_buy": 775.0,
-      "trust_sell": 1533.0,
-      "trust_net": -758.0,
-      "trust_net_prev": -1414.0,
-      "total_net": 120.1,
-      "total_net_prev": -598.2,
-      "main_force_net": 120.1,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 56.03,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 2118428.0,
-      "capital_k": 2400690.0,
-      "eps": 3.79,
-      "fin_period": "2026Q3",
-      "score": 42.2
     },
     {
       "code": "7828",
@@ -4648,7 +4532,65 @@
       "capital_k": 405319.0,
       "eps": 4.12,
       "fin_period": "2026Q3",
-      "score": 41.8
+      "score": 42.5
+    },
+    {
+      "code": "4770",
+      "name": "上品",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 248.5,
+      "change": 8.5,
+      "volume_lots": 187.2,
+      "vol_hist": [
+        [
+          "20261228",
+          118.3
+        ],
+        [
+          "20261224",
+          100.8
+        ],
+        [
+          "20261223",
+          176.6
+        ],
+        [
+          "20261222",
+          138.8
+        ],
+        [
+          "20261221",
+          225.5
+        ]
+      ],
+      "foreign_buy": 113.1,
+      "foreign_sell": 70.2,
+      "foreign_net": 42.9,
+      "foreign_net_prev": -2.9,
+      "trust_buy": 0.0,
+      "trust_sell": 34.0,
+      "trust_net": -34.0,
+      "trust_net_prev": 0.0,
+      "total_net": 9.9,
+      "total_net_prev": -7.9,
+      "main_force_net": 9.9,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 61.98,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 650620.0,
+      "capital_k": 799760.0,
+      "eps": 4.27,
+      "fin_period": "2026Q3",
+      "score": 42.1
     },
     {
       "code": "8227",
@@ -4706,65 +4648,7 @@
       "capital_k": 395430.0,
       "eps": 0.58,
       "fin_period": "2026Q3",
-      "score": 41.4
-    },
-    {
-      "code": "6953",
-      "name": "家碩",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 185.0,
-      "change": 0.0,
-      "volume_lots": 3.0,
-      "vol_hist": [
-        [
-          "20261228",
-          24.0
-        ],
-        [
-          "20261224",
-          5.0
-        ],
-        [
-          "20261223",
-          11.0
-        ],
-        [
-          "20261222",
-          18.0
-        ],
-        [
-          "20261221",
-          10.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 0.0,
-      "total_net_prev": -6.0,
-      "main_force_net": 0.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 56.2,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 534627.0,
-      "capital_k": 300146.0,
-      "eps": 3.39,
-      "fin_period": "2026Q3",
-      "score": 40.4
+      "score": 42.0
     },
     {
       "code": "1268",
@@ -4822,7 +4706,123 @@
       "capital_k": 422237.0,
       "eps": 1.99,
       "fin_period": "2026Q3",
-      "score": 40.4
+      "score": 42.0
+    },
+    {
+      "code": "6953",
+      "name": "家碩",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 185.0,
+      "change": 0.0,
+      "volume_lots": 3.0,
+      "vol_hist": [
+        [
+          "20261228",
+          24.0
+        ],
+        [
+          "20261224",
+          5.0
+        ],
+        [
+          "20261223",
+          11.0
+        ],
+        [
+          "20261222",
+          18.0
+        ],
+        [
+          "20261221",
+          10.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 0.0,
+      "total_net_prev": -6.0,
+      "main_force_net": 0.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 56.2,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 534627.0,
+      "capital_k": 300146.0,
+      "eps": 3.39,
+      "fin_period": "2026Q3",
+      "score": 41.5
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 323.5,
+      "change": 14.5,
+      "volume_lots": 5601.1,
+      "vol_hist": [
+        [
+          "20261228",
+          3803.3
+        ],
+        [
+          "20261224",
+          6142.7
+        ],
+        [
+          "20261223",
+          5808.1
+        ],
+        [
+          "20261222",
+          2876.7
+        ],
+        [
+          "20261221",
+          929.0
+        ]
+      ],
+      "foreign_buy": 2434.4,
+      "foreign_sell": 1579.1,
+      "foreign_net": 855.3,
+      "foreign_net_prev": 820.3,
+      "trust_buy": 775.0,
+      "trust_sell": 1533.0,
+      "trust_net": -758.0,
+      "trust_net_prev": -1414.0,
+      "total_net": 120.1,
+      "total_net_prev": -598.2,
+      "main_force_net": 120.1,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 56.03,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 2118428.0,
+      "capital_k": 2400690.0,
+      "eps": 3.79,
+      "fin_period": "2026Q3",
+      "score": 41.1
     },
     {
       "code": "3147",
@@ -4880,7 +4880,7 @@
       "capital_k": 436868.0,
       "eps": 6.09,
       "fin_period": "2026Q3",
-      "score": 39.5
+      "score": 39.9
     },
     {
       "code": "5529",
@@ -4938,123 +4938,7 @@
       "capital_k": 1057693.0,
       "eps": 4.29,
       "fin_period": "2026Q3",
-      "score": 38.4
-    },
-    {
-      "code": "6788",
-      "name": "華景電",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 263.5,
-      "change": 8.5,
-      "volume_lots": 180.0,
-      "vol_hist": [
-        [
-          "20261228",
-          211.0
-        ],
-        [
-          "20261224",
-          147.0
-        ],
-        [
-          "20261223",
-          180.0
-        ],
-        [
-          "20261222",
-          119.0
-        ],
-        [
-          "20261221",
-          176.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 47.6,
-      "total_net_prev": 22.4,
-      "main_force_net": 47.6,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 14.25,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 230697.0,
-      "capital_k": 387397.0,
-      "eps": 6.14,
-      "fin_period": "2026Q3",
-      "score": 37.7
-    },
-    {
-      "code": "6486",
-      "name": "互動",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 83.8,
-      "change": 1.8,
-      "volume_lots": 107.0,
-      "vol_hist": [
-        [
-          "20261228",
-          48.0
-        ],
-        [
-          "20261224",
-          43.0
-        ],
-        [
-          "20261223",
-          123.0
-        ],
-        [
-          "20261222",
-          140.0
-        ],
-        [
-          "20261221",
-          33.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 22.5,
-      "total_net_prev": 9.5,
-      "main_force_net": 22.5,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 41.73,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 486127.0,
-      "capital_k": 508933.0,
-      "eps": 4.89,
-      "fin_period": "2026Q3",
-      "score": 37.5
+      "score": 39.1
     },
     {
       "code": "8462",
@@ -5112,7 +4996,7 @@
       "capital_k": 803801.0,
       "eps": 3.17,
       "fin_period": "2026Q3",
-      "score": 37.1
+      "score": 38.1
     },
     {
       "code": "4565",
@@ -5170,7 +5054,7 @@
       "capital_k": 617400.0,
       "eps": 2.73,
       "fin_period": "2026Q3",
-      "score": 36.8
+      "score": 37.9
     },
     {
       "code": "3402",
@@ -5228,11 +5112,11 @@
       "capital_k": 730476.0,
       "eps": 2.82,
       "fin_period": "2026Q3",
-      "score": 36.6
+      "score": 37.6
     },
     {
-      "code": "5511",
-      "name": "德昌",
+      "code": "6486",
+      "name": "互動",
       "market": "otc",
       "conds": {
         "c1": false,
@@ -5242,29 +5126,29 @@
         "c5": true
       },
       "passed": 3,
-      "close": 74.1,
-      "change": 0.3,
-      "volume_lots": 150.0,
+      "close": 83.8,
+      "change": 1.8,
+      "volume_lots": 107.0,
       "vol_hist": [
         [
           "20261228",
-          53.0
+          48.0
         ],
         [
           "20261224",
-          65.0
+          43.0
         ],
         [
           "20261223",
-          81.0
+          123.0
         ],
         [
           "20261222",
-          75.0
+          140.0
         ],
         [
           "20261221",
-          129.0
+          33.0
         ]
       ],
       "foreign_buy": 0.0,
@@ -5275,18 +5159,76 @@
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": -22.8,
-      "total_net_prev": -18.9,
-      "main_force_net": -22.8,
+      "total_net": 22.5,
+      "total_net_prev": 9.5,
+      "main_force_net": 22.5,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 59.69,
+      "big_holder_pct": 41.73,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 1926503.0,
-      "capital_k": 1360000.0,
-      "eps": 3.65,
+      "contract_liab_k": 486127.0,
+      "capital_k": 508933.0,
+      "eps": 4.89,
       "fin_period": "2026Q3",
-      "score": 36.4
+      "score": 37.6
+    },
+    {
+      "code": "6788",
+      "name": "華景電",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 263.5,
+      "change": 8.5,
+      "volume_lots": 180.0,
+      "vol_hist": [
+        [
+          "20261228",
+          211.0
+        ],
+        [
+          "20261224",
+          147.0
+        ],
+        [
+          "20261223",
+          180.0
+        ],
+        [
+          "20261222",
+          119.0
+        ],
+        [
+          "20261221",
+          176.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 47.6,
+      "total_net_prev": 22.4,
+      "main_force_net": 47.6,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 14.25,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 230697.0,
+      "capital_k": 387397.0,
+      "eps": 6.14,
+      "fin_period": "2026Q3",
+      "score": 37.5
     },
     {
       "code": "5903",
@@ -5344,11 +5286,11 @@
       "capital_k": 2232200.0,
       "eps": 2.38,
       "fin_period": "2026Q3",
-      "score": 36.3
+      "score": 37.5
     },
     {
-      "code": "6419",
-      "name": "京晨科",
+      "code": "5511",
+      "name": "德昌",
       "market": "otc",
       "conds": {
         "c1": false,
@@ -5358,29 +5300,29 @@
         "c5": true
       },
       "passed": 3,
-      "close": 92.0,
-      "change": 3.5,
-      "volume_lots": 42.0,
+      "close": 74.1,
+      "change": 0.3,
+      "volume_lots": 150.0,
       "vol_hist": [
         [
           "20261228",
-          55.0
+          53.0
         ],
         [
           "20261224",
-          43.0
+          65.0
         ],
         [
           "20261223",
-          76.0
+          81.0
         ],
         [
           "20261222",
-          71.0
+          75.0
         ],
         [
           "20261221",
-          62.0
+          129.0
         ]
       ],
       "foreign_buy": 0.0,
@@ -5391,18 +5333,18 @@
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": 14.9,
-      "total_net_prev": -5.0,
-      "main_force_net": 14.9,
+      "total_net": -22.8,
+      "total_net_prev": -18.9,
+      "main_force_net": -22.8,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 32.17,
+      "big_holder_pct": 59.69,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 92557.0,
-      "capital_k": 131592.0,
-      "eps": 3.7,
+      "contract_liab_k": 1926503.0,
+      "capital_k": 1360000.0,
+      "eps": 3.65,
       "fin_period": "2026Q3",
-      "score": 35.0
+      "score": 37.2
     },
     {
       "code": "6596",
@@ -5460,12 +5402,12 @@
       "capital_k": 380000.0,
       "eps": 2.47,
       "fin_period": "2026Q3",
-      "score": 34.8
+      "score": 35.7
     },
     {
-      "code": "5206",
-      "name": "坤悅",
-      "market": "otc",
+      "code": "5522",
+      "name": "遠雄",
+      "market": "tse",
       "conds": {
         "c1": false,
         "c2": false,
@@ -5474,51 +5416,51 @@
         "c5": true
       },
       "passed": 3,
-      "close": 22.1,
-      "change": 0.0,
-      "volume_lots": 151.0,
+      "close": 65.0,
+      "change": -1.5,
+      "volume_lots": 405.0,
       "vol_hist": [
         [
           "20261228",
-          72.0
+          688.2
         ],
         [
           "20261224",
-          104.0
+          598.6
         ],
         [
           "20261223",
-          77.0
+          557.0
         ],
         [
           "20261222",
-          69.0
+          542.2
         ],
         [
           "20261221",
-          126.0
+          878.3
         ]
       ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
+      "foreign_buy": 194.0,
+      "foreign_sell": 310.1,
+      "foreign_net": -116.1,
+      "foreign_net_prev": 284.2,
       "trust_buy": 0.0,
       "trust_sell": 0.0,
       "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 15.0,
-      "total_net_prev": -21.0,
-      "main_force_net": 15.0,
+      "trust_net_prev": -6.6,
+      "total_net": -84.1,
+      "total_net_prev": 234.6,
+      "main_force_net": -84.1,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 80.84,
+      "big_holder_pct": 86.16,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 1562082.0,
-      "capital_k": 2010934.0,
-      "eps": 3.41,
+      "contract_liab_k": 12020966.0,
+      "capital_k": 7815962.0,
+      "eps": 2.71,
       "fin_period": "2026Q3",
-      "score": 34.8
+      "score": 34.5
     },
     {
       "code": "2535",
@@ -5576,7 +5518,123 @@
       "capital_k": 2707940.0,
       "eps": 2.2,
       "fin_period": "2026Q3",
-      "score": 33.5
+      "score": 34.4
+    },
+    {
+      "code": "6419",
+      "name": "京晨科",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 92.0,
+      "change": 3.5,
+      "volume_lots": 42.0,
+      "vol_hist": [
+        [
+          "20261228",
+          55.0
+        ],
+        [
+          "20261224",
+          43.0
+        ],
+        [
+          "20261223",
+          76.0
+        ],
+        [
+          "20261222",
+          71.0
+        ],
+        [
+          "20261221",
+          62.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 14.9,
+      "total_net_prev": -5.0,
+      "main_force_net": 14.9,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 32.17,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 92557.0,
+      "capital_k": 131592.0,
+      "eps": 3.7,
+      "fin_period": "2026Q3",
+      "score": 34.3
+    },
+    {
+      "code": "5206",
+      "name": "坤悅",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 22.1,
+      "change": 0.0,
+      "volume_lots": 151.0,
+      "vol_hist": [
+        [
+          "20261228",
+          72.0
+        ],
+        [
+          "20261224",
+          104.0
+        ],
+        [
+          "20261223",
+          77.0
+        ],
+        [
+          "20261222",
+          69.0
+        ],
+        [
+          "20261221",
+          126.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 15.0,
+      "total_net_prev": -21.0,
+      "main_force_net": 15.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 80.84,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 1562082.0,
+      "capital_k": 2010934.0,
+      "eps": 3.41,
+      "fin_period": "2026Q3",
+      "score": 34.1
     },
     {
       "code": "2937",
@@ -5634,12 +5692,12 @@
       "capital_k": 478962.0,
       "eps": 0.73,
       "fin_period": "2026Q3",
-      "score": 33.5
+      "score": 33.6
     },
     {
-      "code": "5522",
-      "name": "遠雄",
-      "market": "tse",
+      "code": "4506",
+      "name": "崇友",
+      "market": "otc",
       "conds": {
         "c1": false,
         "c2": false,
@@ -5648,49 +5706,49 @@
         "c5": true
       },
       "passed": 3,
-      "close": 65.0,
-      "change": -1.5,
-      "volume_lots": 405.0,
+      "close": 109.5,
+      "change": -0.5,
+      "volume_lots": 50.0,
       "vol_hist": [
         [
           "20261228",
-          688.2
+          46.0
         ],
         [
           "20261224",
-          598.6
+          21.0
         ],
         [
           "20261223",
-          557.0
+          39.0
         ],
         [
           "20261222",
-          542.2
+          41.0
         ],
         [
           "20261221",
-          878.3
+          30.0
         ]
       ],
-      "foreign_buy": 194.0,
-      "foreign_sell": 310.1,
-      "foreign_net": -116.1,
-      "foreign_net_prev": 284.2,
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
       "trust_buy": 0.0,
       "trust_sell": 0.0,
       "trust_net": 0.0,
-      "trust_net_prev": -6.6,
-      "total_net": -84.1,
-      "total_net_prev": 234.6,
-      "main_force_net": -84.1,
+      "trust_net_prev": 0.0,
+      "total_net": -24.8,
+      "total_net_prev": 5.8,
+      "main_force_net": -24.8,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 86.16,
+      "big_holder_pct": 74.65,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 12020966.0,
-      "capital_k": 7815962.0,
-      "eps": 2.71,
+      "contract_liab_k": 3351432.0,
+      "capital_k": 1770120.0,
+      "eps": 1.89,
       "fin_period": "2026Q3",
       "score": 33.4
     },
@@ -5750,65 +5808,7 @@
       "capital_k": 17513743.0,
       "eps": 5.96,
       "fin_period": "2026Q3",
-      "score": 33.2
-    },
-    {
-      "code": "3035",
-      "name": "智原",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 3,
-      "close": 190.0,
-      "change": 10.0,
-      "volume_lots": 2992.3,
-      "vol_hist": [
-        [
-          "20261228",
-          3716.8
-        ],
-        [
-          "20261224",
-          4330.9
-        ],
-        [
-          "20261223",
-          6993.0
-        ],
-        [
-          "20261222",
-          6792.9
-        ],
-        [
-          "20261221",
-          9461.2
-        ]
-      ],
-      "foreign_buy": 1147.8,
-      "foreign_sell": 733.5,
-      "foreign_net": 414.2,
-      "foreign_net_prev": -144.7,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 589.3,
-      "total_net_prev": -184.8,
-      "main_force_net": 589.3,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 30.26,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 2866007.0,
-      "capital_k": 2605503.0,
-      "eps": 1.07,
-      "fin_period": "2026Q3",
-      "score": 33.1
+      "score": 33.3
     },
     {
       "code": "7848",
@@ -5869,6 +5869,64 @@
       "score": 33.1
     },
     {
+      "code": "3035",
+      "name": "智原",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 3,
+      "close": 190.0,
+      "change": 10.0,
+      "volume_lots": 2992.3,
+      "vol_hist": [
+        [
+          "20261228",
+          3716.8
+        ],
+        [
+          "20261224",
+          4330.9
+        ],
+        [
+          "20261223",
+          6993.0
+        ],
+        [
+          "20261222",
+          6792.9
+        ],
+        [
+          "20261221",
+          9461.2
+        ]
+      ],
+      "foreign_buy": 1147.8,
+      "foreign_sell": 733.5,
+      "foreign_net": 414.2,
+      "foreign_net_prev": -144.7,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 589.3,
+      "total_net_prev": -184.8,
+      "main_force_net": 589.3,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 30.26,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 2866007.0,
+      "capital_k": 2605503.0,
+      "eps": 1.07,
+      "fin_period": "2026Q3",
+      "score": 32.3
+    },
+    {
       "code": "1535",
       "name": "中宇",
       "market": "tse",
@@ -5924,65 +5982,7 @@
       "capital_k": 1237426.0,
       "eps": 0.8,
       "fin_period": "2026Q3",
-      "score": 32.7
-    },
-    {
-      "code": "2509",
-      "name": "全坤建",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 3,
-      "close": 12.4,
-      "change": 0.3,
-      "volume_lots": 85.7,
-      "vol_hist": [
-        [
-          "20261228",
-          53.6
-        ],
-        [
-          "20261224",
-          31.5
-        ],
-        [
-          "20261223",
-          67.9
-        ],
-        [
-          "20261222",
-          14.7
-        ],
-        [
-          "20261221",
-          51.9
-        ]
-      ],
-      "foreign_buy": 30.0,
-      "foreign_sell": 1.0,
-      "foreign_net": 29.0,
-      "foreign_net_prev": -1.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 60.0,
-      "total_net_prev": -19.0,
-      "main_force_net": 60.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 64.73,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 2528709.0,
-      "capital_k": 2245505.0,
-      "eps": 0.8,
-      "fin_period": "2026Q3",
-      "score": 32.2
+      "score": 32.0
     },
     {
       "code": "2597",
@@ -6040,65 +6040,65 @@
       "capital_k": 3107160.0,
       "eps": 3.24,
       "fin_period": "2026Q3",
-      "score": 31.8
+      "score": 31.9
     },
     {
-      "code": "4506",
-      "name": "崇友",
-      "market": "otc",
+      "code": "2509",
+      "name": "全坤建",
+      "market": "tse",
       "conds": {
         "c1": false,
-        "c2": false,
+        "c2": true,
         "c3": true,
         "c4": true,
-        "c5": true
+        "c5": false
       },
       "passed": 3,
-      "close": 109.5,
-      "change": -0.5,
-      "volume_lots": 50.0,
+      "close": 12.4,
+      "change": 0.3,
+      "volume_lots": 85.7,
       "vol_hist": [
         [
           "20261228",
-          46.0
+          53.6
         ],
         [
           "20261224",
-          21.0
+          31.5
         ],
         [
           "20261223",
-          39.0
+          67.9
         ],
         [
           "20261222",
-          41.0
+          14.7
         ],
         [
           "20261221",
-          30.0
+          51.9
         ]
       ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
+      "foreign_buy": 30.0,
+      "foreign_sell": 1.0,
+      "foreign_net": 29.0,
+      "foreign_net_prev": -1.0,
       "trust_buy": 0.0,
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": -24.8,
-      "total_net_prev": 5.8,
-      "main_force_net": -24.8,
+      "total_net": 60.0,
+      "total_net_prev": -19.0,
+      "main_force_net": 60.0,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 74.65,
+      "big_holder_pct": 64.73,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 3351432.0,
-      "capital_k": 1770120.0,
-      "eps": 1.89,
+      "contract_liab_k": 2528709.0,
+      "capital_k": 2245505.0,
+      "eps": 0.8,
       "fin_period": "2026Q3",
-      "score": 31.7
+      "score": 31.5
     },
     {
       "code": "6488",
@@ -6156,7 +6156,7 @@
       "capital_k": 5281137.0,
       "eps": 3.13,
       "fin_period": "2026Q3",
-      "score": 30.5
+      "score": 31.1
     },
     {
       "code": "1532",
@@ -6214,181 +6214,7 @@
       "capital_k": 4226043.0,
       "eps": 0.67,
       "fin_period": "2026Q3",
-      "score": 30.2
-    },
-    {
-      "code": "3680",
-      "name": "家登",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 416.0,
-      "change": -2.0,
-      "volume_lots": 5884.0,
-      "vol_hist": [
-        [
-          "20261228",
-          2350.0
-        ],
-        [
-          "20261224",
-          842.0
-        ],
-        [
-          "20261223",
-          597.0
-        ],
-        [
-          "20261222",
-          441.0
-        ],
-        [
-          "20261221",
-          557.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -237.4,
-      "total_net_prev": -330.1,
-      "main_force_net": -237.4,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 40.92,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 640001.0,
-      "capital_k": 967071.0,
-      "eps": 4.46,
-      "fin_period": "2026Q3",
-      "score": 29.4
-    },
-    {
-      "code": "7722",
-      "name": "LINEPAY",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 202.5,
-      "change": 7.0,
-      "volume_lots": 31.9,
-      "vol_hist": [
-        [
-          "20261228",
-          41.3
-        ],
-        [
-          "20261224",
-          42.7
-        ],
-        [
-          "20261223",
-          21.8
-        ],
-        [
-          "20261222",
-          80.2
-        ],
-        [
-          "20261221",
-          100.1
-        ]
-      ],
-      "foreign_buy": 17.5,
-      "foreign_sell": 8.3,
-      "foreign_net": 9.2,
-      "foreign_net_prev": -11.3,
-      "trust_buy": 0.0,
-      "trust_sell": 9.0,
-      "trust_net": -9.0,
-      "trust_net_prev": 0.0,
-      "total_net": 0.2,
-      "total_net_prev": -11.4,
-      "main_force_net": 0.2,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 83.54,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 393294.0,
-      "capital_k": 720362.0,
-      "eps": 1.95,
-      "fin_period": "2026Q3",
-      "score": 29.2
-    },
-    {
-      "code": "6281",
-      "name": "全國電",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 3,
-      "close": 48.5,
-      "change": 0.2,
-      "volume_lots": 12.8,
-      "vol_hist": [
-        [
-          "20261228",
-          2.4
-        ],
-        [
-          "20261224",
-          17.5
-        ],
-        [
-          "20261223",
-          6.2
-        ],
-        [
-          "20261222",
-          21.2
-        ],
-        [
-          "20261221",
-          35.7
-        ]
-      ],
-      "foreign_buy": 6.0,
-      "foreign_sell": 1.0,
-      "foreign_net": 5.0,
-      "foreign_net_prev": -1.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 5.0,
-      "total_net_prev": -1.0,
-      "main_force_net": 5.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 43.57,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 865728.0,
-      "capital_k": 991729.0,
-      "eps": 0.9,
-      "fin_period": "2026Q3",
-      "score": 29.1
+      "score": 30.8
     },
     {
       "code": "6425",
@@ -6446,7 +6272,181 @@
       "capital_k": 513840.0,
       "eps": 0.51,
       "fin_period": "2026Q3",
-      "score": 29.0
+      "score": 29.7
+    },
+    {
+      "code": "3680",
+      "name": "家登",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 416.0,
+      "change": -2.0,
+      "volume_lots": 5884.0,
+      "vol_hist": [
+        [
+          "20261228",
+          2350.0
+        ],
+        [
+          "20261224",
+          842.0
+        ],
+        [
+          "20261223",
+          597.0
+        ],
+        [
+          "20261222",
+          441.0
+        ],
+        [
+          "20261221",
+          557.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -237.4,
+      "total_net_prev": -330.1,
+      "main_force_net": -237.4,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 40.92,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 640001.0,
+      "capital_k": 967071.0,
+      "eps": 4.46,
+      "fin_period": "2026Q3",
+      "score": 29.5
+    },
+    {
+      "code": "6281",
+      "name": "全國電",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 3,
+      "close": 48.5,
+      "change": 0.2,
+      "volume_lots": 12.8,
+      "vol_hist": [
+        [
+          "20261228",
+          2.4
+        ],
+        [
+          "20261224",
+          17.5
+        ],
+        [
+          "20261223",
+          6.2
+        ],
+        [
+          "20261222",
+          21.2
+        ],
+        [
+          "20261221",
+          35.7
+        ]
+      ],
+      "foreign_buy": 6.0,
+      "foreign_sell": 1.0,
+      "foreign_net": 5.0,
+      "foreign_net_prev": -1.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 5.0,
+      "total_net_prev": -1.0,
+      "main_force_net": 5.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 43.57,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 865728.0,
+      "capital_k": 991729.0,
+      "eps": 0.9,
+      "fin_period": "2026Q3",
+      "score": 28.2
+    },
+    {
+      "code": "7722",
+      "name": "LINEPAY",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 202.5,
+      "change": 7.0,
+      "volume_lots": 31.9,
+      "vol_hist": [
+        [
+          "20261228",
+          41.3
+        ],
+        [
+          "20261224",
+          42.7
+        ],
+        [
+          "20261223",
+          21.8
+        ],
+        [
+          "20261222",
+          80.2
+        ],
+        [
+          "20261221",
+          100.1
+        ]
+      ],
+      "foreign_buy": 17.5,
+      "foreign_sell": 8.3,
+      "foreign_net": 9.2,
+      "foreign_net_prev": -11.3,
+      "trust_buy": 0.0,
+      "trust_sell": 9.0,
+      "trust_net": -9.0,
+      "trust_net_prev": 0.0,
+      "total_net": 0.2,
+      "total_net_prev": -11.4,
+      "main_force_net": 0.2,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 83.54,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 393294.0,
+      "capital_k": 720362.0,
+      "eps": 1.95,
+      "fin_period": "2026Q3",
+      "score": 27.9
     },
     {
       "code": "5706",
@@ -6503,122 +6503,6 @@
       "contract_liab_k": 633993.0,
       "capital_k": 837679.0,
       "eps": 1.2,
-      "fin_period": "2026Q3",
-      "score": 28.8
-    },
-    {
-      "code": "6689",
-      "name": "伊雲谷",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 3,
-      "close": 65.7,
-      "change": 2.9,
-      "volume_lots": 703.5,
-      "vol_hist": [
-        [
-          "20261228",
-          1118.7
-        ],
-        [
-          "20261224",
-          1535.7
-        ],
-        [
-          "20261223",
-          1424.2
-        ],
-        [
-          "20261222",
-          758.3
-        ],
-        [
-          "20261221",
-          696.0
-        ]
-      ],
-      "foreign_buy": 463.1,
-      "foreign_sell": 150.1,
-      "foreign_net": 313.1,
-      "foreign_net_prev": -99.7,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 314.1,
-      "total_net_prev": -95.4,
-      "main_force_net": 314.1,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 37.05,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 711608.0,
-      "capital_k": 680000.0,
-      "eps": 0.06,
-      "fin_period": "2026Q3",
-      "score": 27.8
-    },
-    {
-      "code": "5525",
-      "name": "順天",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 3,
-      "close": 20.4,
-      "change": 0.0,
-      "volume_lots": 66.0,
-      "vol_hist": [
-        [
-          "20261228",
-          32.0
-        ],
-        [
-          "20261224",
-          22.5
-        ],
-        [
-          "20261223",
-          51.9
-        ],
-        [
-          "20261222",
-          35.7
-        ],
-        [
-          "20261221",
-          62.9
-        ]
-      ],
-      "foreign_buy": 29.0,
-      "foreign_sell": 1.0,
-      "foreign_net": 28.0,
-      "foreign_net_prev": -3.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 28.0,
-      "total_net_prev": -2.0,
-      "main_force_net": 28.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 84.52,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 2778677.0,
-      "capital_k": 3181054.0,
-      "eps": 0.6,
       "fin_period": "2026Q3",
       "score": 27.8
     },
@@ -6678,12 +6562,12 @@
       "capital_k": 939460.0,
       "eps": 4.03,
       "fin_period": "2026Q3",
-      "score": 27.4
+      "score": 27.8
     },
     {
-      "code": "6143",
-      "name": "振曜",
-      "market": "otc",
+      "code": "6689",
+      "name": "伊雲谷",
+      "market": "tse",
       "conds": {
         "c1": false,
         "c2": true,
@@ -6692,49 +6576,223 @@
         "c5": false
       },
       "passed": 3,
-      "close": 73.9,
-      "change": 3.5,
-      "volume_lots": 537.0,
+      "close": 65.7,
+      "change": 2.9,
+      "volume_lots": 703.5,
       "vol_hist": [
         [
           "20261228",
-          414.0
+          1118.7
         ],
         [
           "20261224",
-          481.0
+          1535.7
         ],
         [
           "20261223",
-          610.0
+          1424.2
         ],
         [
           "20261222",
-          1016.0
+          758.3
         ],
         [
           "20261221",
-          428.0
+          696.0
         ]
       ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
+      "foreign_buy": 463.1,
+      "foreign_sell": 150.1,
+      "foreign_net": 313.1,
+      "foreign_net_prev": -99.7,
       "trust_buy": 0.0,
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": 103.1,
-      "total_net_prev": -25.8,
-      "main_force_net": 103.1,
+      "total_net": 314.1,
+      "total_net_prev": -95.4,
+      "main_force_net": 314.1,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 18.93,
+      "big_holder_pct": 37.05,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 633963.0,
-      "capital_k": 860589.0,
-      "eps": 1.44,
+      "contract_liab_k": 711608.0,
+      "capital_k": 680000.0,
+      "eps": 0.06,
+      "fin_period": "2026Q3",
+      "score": 27.1
+    },
+    {
+      "code": "5525",
+      "name": "順天",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 3,
+      "close": 20.4,
+      "change": 0.0,
+      "volume_lots": 66.0,
+      "vol_hist": [
+        [
+          "20261228",
+          32.0
+        ],
+        [
+          "20261224",
+          22.5
+        ],
+        [
+          "20261223",
+          51.9
+        ],
+        [
+          "20261222",
+          35.7
+        ],
+        [
+          "20261221",
+          62.9
+        ]
+      ],
+      "foreign_buy": 29.0,
+      "foreign_sell": 1.0,
+      "foreign_net": 28.0,
+      "foreign_net_prev": -3.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 28.0,
+      "total_net_prev": -2.0,
+      "main_force_net": 28.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 84.52,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 2778677.0,
+      "capital_k": 3181054.0,
+      "eps": 0.6,
+      "fin_period": "2026Q3",
+      "score": 26.9
+    },
+    {
+      "code": "7795",
+      "name": "長廣",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 219.0,
+      "change": 15.0,
+      "volume_lots": 455.1,
+      "vol_hist": [
+        [
+          "20261228",
+          387.1
+        ],
+        [
+          "20261224",
+          603.1
+        ],
+        [
+          "20261223",
+          603.8
+        ],
+        [
+          "20261222",
+          391.7
+        ],
+        [
+          "20261221",
+          172.1
+        ]
+      ],
+      "foreign_buy": 260.0,
+      "foreign_sell": 163.5,
+      "foreign_net": 96.6,
+      "foreign_net_prev": 118.0,
+      "trust_buy": 0.0,
+      "trust_sell": 105.0,
+      "trust_net": -105.0,
+      "trust_net_prev": -105.0,
+      "total_net": -6.4,
+      "total_net_prev": 12.9,
+      "main_force_net": -6.4,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 63.0,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 871304.0,
+      "capital_k": 788285.0,
+      "eps": 2.17,
+      "fin_period": "2026Q3",
+      "score": 25.4
+    },
+    {
+      "code": "2348",
+      "name": "海悅",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true
+      },
+      "passed": 3,
+      "close": 55.7,
+      "change": 1.5,
+      "volume_lots": 245.3,
+      "vol_hist": [
+        [
+          "20261228",
+          126.8
+        ],
+        [
+          "20261224",
+          87.3
+        ],
+        [
+          "20261223",
+          176.4
+        ],
+        [
+          "20261222",
+          201.1
+        ],
+        [
+          "20261221",
+          968.8
+        ]
+      ],
+      "foreign_buy": 50.0,
+      "foreign_sell": 117.1,
+      "foreign_net": -67.1,
+      "foreign_net_prev": 10.4,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -72.1,
+      "total_net_prev": 10.4,
+      "main_force_net": -72.1,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 64.4,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 2980518.0,
+      "capital_k": 1894856.0,
+      "eps": 2.16,
       "fin_period": "2026Q3",
       "score": 25.4
     },
@@ -6794,65 +6852,65 @@
       "capital_k": 327783.0,
       "eps": 3.44,
       "fin_period": "2026Q3",
-      "score": 25.4
+      "score": 25.3
     },
     {
-      "code": "7795",
-      "name": "長廣",
-      "market": "tse",
+      "code": "6143",
+      "name": "振曜",
+      "market": "otc",
       "conds": {
         "c1": false,
-        "c2": false,
+        "c2": true,
         "c3": true,
         "c4": true,
-        "c5": true
+        "c5": false
       },
       "passed": 3,
-      "close": 219.0,
-      "change": 15.0,
-      "volume_lots": 455.1,
+      "close": 73.9,
+      "change": 3.5,
+      "volume_lots": 537.0,
       "vol_hist": [
         [
           "20261228",
-          387.1
+          414.0
         ],
         [
           "20261224",
-          603.1
+          481.0
         ],
         [
           "20261223",
-          603.8
+          610.0
         ],
         [
           "20261222",
-          391.7
+          1016.0
         ],
         [
           "20261221",
-          172.1
+          428.0
         ]
       ],
-      "foreign_buy": 260.0,
-      "foreign_sell": 163.5,
-      "foreign_net": 96.6,
-      "foreign_net_prev": 118.0,
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
       "trust_buy": 0.0,
-      "trust_sell": 105.0,
-      "trust_net": -105.0,
-      "trust_net_prev": -105.0,
-      "total_net": -6.4,
-      "total_net_prev": 12.9,
-      "main_force_net": -6.4,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 103.1,
+      "total_net_prev": -25.8,
+      "main_force_net": 103.1,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 63.0,
+      "big_holder_pct": 18.93,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 871304.0,
-      "capital_k": 788285.0,
-      "eps": 2.17,
+      "contract_liab_k": 633963.0,
+      "capital_k": 860589.0,
+      "eps": 1.44,
       "fin_period": "2026Q3",
-      "score": 24.7
+      "score": 24.8
     },
     {
       "code": "3581",
@@ -6910,7 +6968,7 @@
       "capital_k": 510060.0,
       "eps": 0.94,
       "fin_period": "2026Q3",
-      "score": 24.3
+      "score": 23.9
     },
     {
       "code": "6171",
@@ -6968,123 +7026,7 @@
       "capital_k": 1000000.0,
       "eps": 1.49,
       "fin_period": "2026Q3",
-      "score": 24.2
-    },
-    {
-      "code": "2348",
-      "name": "海悅",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": true
-      },
-      "passed": 3,
-      "close": 55.7,
-      "change": 1.5,
-      "volume_lots": 245.3,
-      "vol_hist": [
-        [
-          "20261228",
-          126.8
-        ],
-        [
-          "20261224",
-          87.3
-        ],
-        [
-          "20261223",
-          176.4
-        ],
-        [
-          "20261222",
-          201.1
-        ],
-        [
-          "20261221",
-          968.8
-        ]
-      ],
-      "foreign_buy": 50.0,
-      "foreign_sell": 117.1,
-      "foreign_net": -67.1,
-      "foreign_net_prev": 10.4,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -72.1,
-      "total_net_prev": 10.4,
-      "main_force_net": -72.1,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 64.4,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 2980518.0,
-      "capital_k": 1894856.0,
-      "eps": 2.16,
-      "fin_period": "2026Q3",
-      "score": 23.4
-    },
-    {
-      "code": "2430",
-      "name": "燦坤",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 3,
-      "close": 15.55,
-      "change": -0.05,
-      "volume_lots": 8.2,
-      "vol_hist": [
-        [
-          "20261228",
-          8.4
-        ],
-        [
-          "20261224",
-          31.8
-        ],
-        [
-          "20261223",
-          53.6
-        ],
-        [
-          "20261222",
-          82.2
-        ],
-        [
-          "20261221",
-          61.4
-        ]
-      ],
-      "foreign_buy": 2.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 2.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 2.0,
-      "total_net_prev": 0.0,
-      "main_force_net": 2.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 57.24,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 796684.0,
-      "capital_k": 1168000.0,
-      "eps": 0.12,
-      "fin_period": "2026Q3",
-      "score": 22.9
+      "score": 23.5
     },
     {
       "code": "2101",
@@ -7142,7 +7084,7 @@
       "capital_k": 7339349.0,
       "eps": 1.74,
       "fin_period": "2026Q3",
-      "score": 22.9
+      "score": 23.5
     },
     {
       "code": "5287",
@@ -7200,7 +7142,7 @@
       "capital_k": 657380.0,
       "eps": 3.4,
       "fin_period": "2026Q3",
-      "score": 22.8
+      "score": 22.9
     },
     {
       "code": "2596",
@@ -7257,6 +7199,64 @@
       "contract_liab_k": 1021157.0,
       "capital_k": 1000000.0,
       "eps": 1.67,
+      "fin_period": "2026Q3",
+      "score": 22.6
+    },
+    {
+      "code": "2430",
+      "name": "燦坤",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 3,
+      "close": 15.55,
+      "change": -0.05,
+      "volume_lots": 8.2,
+      "vol_hist": [
+        [
+          "20261228",
+          8.4
+        ],
+        [
+          "20261224",
+          31.8
+        ],
+        [
+          "20261223",
+          53.6
+        ],
+        [
+          "20261222",
+          82.2
+        ],
+        [
+          "20261221",
+          61.4
+        ]
+      ],
+      "foreign_buy": 2.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 2.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 2.0,
+      "total_net_prev": 0.0,
+      "main_force_net": 2.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 57.24,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 796684.0,
+      "capital_k": 1168000.0,
+      "eps": 0.12,
       "fin_period": "2026Q3",
       "score": 21.9
     },
@@ -7316,65 +7316,7 @@
       "capital_k": 2273689.0,
       "eps": 2.81,
       "fin_period": "2026Q3",
-      "score": 21.4
-    },
-    {
-      "code": "2514",
-      "name": "龍邦",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 3,
-      "close": 9.41,
-      "change": 0.01,
-      "volume_lots": 19.6,
-      "vol_hist": [
-        [
-          "20261228",
-          35.7
-        ],
-        [
-          "20261224",
-          12.7
-        ],
-        [
-          "20261223",
-          37.8
-        ],
-        [
-          "20261222",
-          8.2
-        ],
-        [
-          "20261221",
-          93.8
-        ]
-      ],
-      "foreign_buy": 15.0,
-      "foreign_sell": 5.0,
-      "foreign_net": 10.0,
-      "foreign_net_prev": -1.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 10.0,
-      "total_net_prev": -1.0,
-      "main_force_net": 10.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 84.8,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 2134777.0,
-      "capital_k": 3947293.0,
-      "eps": 0.19,
-      "fin_period": "2026Q3",
-      "score": 21.2
+      "score": 21.6
     },
     {
       "code": "8446",
@@ -7432,7 +7374,7 @@
       "capital_k": 529144.0,
       "eps": 2.55,
       "fin_period": "2026Q3",
-      "score": 20.9
+      "score": 21.1
     },
     {
       "code": "2006",
@@ -7490,7 +7432,7 @@
       "capital_k": 7302138.0,
       "eps": 2.4,
       "fin_period": "2026Q3",
-      "score": 20.3
+      "score": 20.7
     },
     {
       "code": "4137",
@@ -7547,6 +7489,64 @@
       "contract_liab_k": 439461.0,
       "capital_k": 824924.0,
       "eps": 2.8,
+      "fin_period": "2026Q3",
+      "score": 20.3
+    },
+    {
+      "code": "2514",
+      "name": "龍邦",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 3,
+      "close": 9.41,
+      "change": 0.01,
+      "volume_lots": 19.6,
+      "vol_hist": [
+        [
+          "20261228",
+          35.7
+        ],
+        [
+          "20261224",
+          12.7
+        ],
+        [
+          "20261223",
+          37.8
+        ],
+        [
+          "20261222",
+          8.2
+        ],
+        [
+          "20261221",
+          93.8
+        ]
+      ],
+      "foreign_buy": 15.0,
+      "foreign_sell": 5.0,
+      "foreign_net": 10.0,
+      "foreign_net_prev": -1.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 10.0,
+      "total_net_prev": -1.0,
+      "main_force_net": 10.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 84.8,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 2134777.0,
+      "capital_k": 3947293.0,
+      "eps": 0.19,
       "fin_period": "2026Q3",
       "score": 20.1
     },
@@ -7606,7 +7606,7 @@
       "capital_k": 299997.0,
       "eps": 3.04,
       "fin_period": "2026Q3",
-      "score": 19.5
+      "score": 19.9
     },
     {
       "code": "5388",
@@ -7664,7 +7664,7 @@
       "capital_k": 3043426.0,
       "eps": 1.75,
       "fin_period": "2026Q3",
-      "score": 17.0
+      "score": 17.2
     },
     {
       "code": "6163",
@@ -7722,7 +7722,7 @@
       "capital_k": 1488387.0,
       "eps": 0.46,
       "fin_period": "2026Q3",
-      "score": 16.3
+      "score": 16.4
     },
     {
       "code": "8054",
@@ -7780,7 +7780,7 @@
       "capital_k": 1087326.0,
       "eps": 0.09,
       "fin_period": "2026Q3",
-      "score": 51.4
+      "score": 52.7
     },
     {
       "code": "4190",
@@ -7838,7 +7838,7 @@
       "capital_k": 612666.0,
       "eps": -0.74,
       "fin_period": "2026Q3",
-      "score": 49.1
+      "score": 49.6
     },
     {
       "code": "5530",
@@ -7896,7 +7896,7 @@
       "capital_k": 4200842.0,
       "eps": 0.71,
       "fin_period": "2026Q3",
-      "score": 45.2
+      "score": 47.5
     },
     {
       "code": "2388",
@@ -7954,7 +7954,7 @@
       "capital_k": 5568536.0,
       "eps": 0.16,
       "fin_period": "2026Q3",
-      "score": 39.8
+      "score": 39.7
     },
     {
       "code": "2548",
@@ -8012,7 +8012,7 @@
       "capital_k": 3357046.0,
       "eps": 1.05,
       "fin_period": "2026Q3",
-      "score": 36.0
+      "score": 37.6
     },
     {
       "code": "9931",
@@ -8070,7 +8070,123 @@
       "capital_k": 1203693.0,
       "eps": 0.84,
       "fin_period": "2026Q3",
-      "score": 36.0
+      "score": 35.4
+    },
+    {
+      "code": "2546",
+      "name": "根基",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 90.5,
+      "change": -0.3,
+      "volume_lots": 58.8,
+      "vol_hist": [
+        [
+          "20261228",
+          20.2
+        ],
+        [
+          "20261224",
+          83.0
+        ],
+        [
+          "20261223",
+          40.6
+        ],
+        [
+          "20261222",
+          62.1
+        ],
+        [
+          "20261221",
+          94.7
+        ]
+      ],
+      "foreign_buy": 18.0,
+      "foreign_sell": 28.0,
+      "foreign_net": -10.0,
+      "foreign_net_prev": -2.9,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -7.0,
+      "total_net_prev": -2.9,
+      "main_force_net": -7.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 59.66,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 3436996.0,
+      "capital_k": 1461871.0,
+      "eps": null,
+      "fin_period": "2026Q3",
+      "score": 35.1
+    },
+    {
+      "code": "4582",
+      "name": "聚恆-創",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 16.45,
+      "change": 0.9,
+      "volume_lots": 42.2,
+      "vol_hist": [
+        [
+          "20261228",
+          35.1
+        ],
+        [
+          "20261224",
+          29.1
+        ],
+        [
+          "20261223",
+          45.2
+        ],
+        [
+          "20261222",
+          47.0
+        ],
+        [
+          "20261221",
+          44.4
+        ]
+      ],
+      "foreign_buy": 2.0,
+      "foreign_sell": 2.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": -5.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 1.0,
+      "total_net_prev": -5.0,
+      "main_force_net": 1.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 43.8,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 1247978.0,
+      "capital_k": 754800.0,
+      "eps": 0.49,
+      "fin_period": "2026Q3",
+      "score": 34.3
     },
     {
       "code": "6122",
@@ -8131,122 +8247,6 @@
       "score": 34.1
     },
     {
-      "code": "4582",
-      "name": "聚恆-創",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 16.45,
-      "change": 0.9,
-      "volume_lots": 42.2,
-      "vol_hist": [
-        [
-          "20261228",
-          35.1
-        ],
-        [
-          "20261224",
-          29.1
-        ],
-        [
-          "20261223",
-          45.2
-        ],
-        [
-          "20261222",
-          47.0
-        ],
-        [
-          "20261221",
-          44.4
-        ]
-      ],
-      "foreign_buy": 2.0,
-      "foreign_sell": 2.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": -5.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 1.0,
-      "total_net_prev": -5.0,
-      "main_force_net": 1.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 43.8,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 1247978.0,
-      "capital_k": 754800.0,
-      "eps": 0.49,
-      "fin_period": "2026Q3",
-      "score": 34.1
-    },
-    {
-      "code": "2546",
-      "name": "根基",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 90.5,
-      "change": -0.3,
-      "volume_lots": 58.8,
-      "vol_hist": [
-        [
-          "20261228",
-          20.2
-        ],
-        [
-          "20261224",
-          83.0
-        ],
-        [
-          "20261223",
-          40.6
-        ],
-        [
-          "20261222",
-          62.1
-        ],
-        [
-          "20261221",
-          94.7
-        ]
-      ],
-      "foreign_buy": 18.0,
-      "foreign_sell": 28.0,
-      "foreign_net": -10.0,
-      "foreign_net_prev": -2.9,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -7.0,
-      "total_net_prev": -2.9,
-      "main_force_net": -7.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 59.66,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 3436996.0,
-      "capital_k": 1461871.0,
-      "eps": null,
-      "fin_period": "2026Q3",
-      "score": 33.3
-    },
-    {
       "code": "3703",
       "name": "欣陸",
       "market": "tse",
@@ -8302,7 +8302,7 @@
       "capital_k": 8232160.0,
       "eps": 1.3,
       "fin_period": "2026Q3",
-      "score": 32.7
+      "score": 33.9
     },
     {
       "code": "2743",
@@ -8360,7 +8360,7 @@
       "capital_k": 468152.0,
       "eps": 1.19,
       "fin_period": "2026Q3",
-      "score": 32.4
+      "score": 33.8
     },
     {
       "code": "2540",
@@ -8418,7 +8418,7 @@
       "capital_k": 9448741.0,
       "eps": 1.06,
       "fin_period": "2026Q3",
-      "score": 30.5
+      "score": 29.6
     },
     {
       "code": "2359",
@@ -8476,65 +8476,7 @@
       "capital_k": 1714711.0,
       "eps": 0.35,
       "fin_period": "2026Q3",
-      "score": 29.8
-    },
-    {
-      "code": "6177",
-      "name": "達麗",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 41.15,
-      "change": 0.25,
-      "volume_lots": 457.7,
-      "vol_hist": [
-        [
-          "20261228",
-          616.1
-        ],
-        [
-          "20261224",
-          392.9
-        ],
-        [
-          "20261223",
-          463.6
-        ],
-        [
-          "20261222",
-          536.0
-        ],
-        [
-          "20261221",
-          3965.6
-        ]
-      ],
-      "foreign_buy": 224.2,
-      "foreign_sell": 263.2,
-      "foreign_net": -39.0,
-      "foreign_net_prev": -158.1,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": -6.7,
-      "total_net": 4.0,
-      "total_net_prev": -218.2,
-      "main_force_net": 4.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 66.76,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 4244559.0,
-      "capital_k": 4723707.0,
-      "eps": 1.49,
-      "fin_period": "2026Q3",
-      "score": 27.9
+      "score": 29.1
     },
     {
       "code": "5515",
@@ -8592,7 +8534,7 @@
       "capital_k": 2016001.0,
       "eps": 1.29,
       "fin_period": "2026Q3",
-      "score": 27.9
+      "score": 29.0
     },
     {
       "code": "2013",
@@ -8650,11 +8592,11 @@
       "capital_k": 2000000.0,
       "eps": 0.86,
       "fin_period": "2026Q3",
-      "score": 27.6
+      "score": 28.8
     },
     {
-      "code": "2243",
-      "name": "宏旭-KY",
+      "code": "6177",
+      "name": "達麗",
       "market": "tse",
       "conds": {
         "c1": false,
@@ -8664,167 +8606,51 @@
         "c5": false
       },
       "passed": 2,
-      "close": 26.65,
-      "change": 1.55,
-      "volume_lots": 158.2,
+      "close": 41.15,
+      "change": 0.25,
+      "volume_lots": 457.7,
       "vol_hist": [
         [
           "20261228",
-          73.7
+          616.1
         ],
         [
           "20261224",
-          193.8
+          392.9
         ],
         [
           "20261223",
-          60.1
+          463.6
         ],
         [
           "20261222",
-          126.7
+          536.0
         ],
         [
           "20261221",
-          138.8
+          3965.6
         ]
       ],
-      "foreign_buy": 70.0,
-      "foreign_sell": 48.0,
-      "foreign_net": 22.0,
-      "foreign_net_prev": -29.0,
+      "foreign_buy": 224.2,
+      "foreign_sell": 263.2,
+      "foreign_net": -39.0,
+      "foreign_net_prev": -158.1,
       "trust_buy": 0.0,
       "trust_sell": 0.0,
       "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 22.0,
-      "total_net_prev": -29.0,
-      "main_force_net": 22.0,
+      "trust_net_prev": -6.7,
+      "total_net": 4.0,
+      "total_net_prev": -218.2,
+      "main_force_net": 4.0,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 52.44,
+      "big_holder_pct": 66.76,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 765142.0,
-      "capital_k": 773736.0,
-      "eps": -0.16,
+      "contract_liab_k": 4244559.0,
+      "capital_k": 4723707.0,
+      "eps": 1.49,
       "fin_period": "2026Q3",
-      "score": 26.7
-    },
-    {
-      "code": "6464",
-      "name": "台數科",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 74.8,
-      "change": -0.1,
-      "volume_lots": 5.1,
-      "vol_hist": [
-        [
-          "20261228",
-          9.0
-        ],
-        [
-          "20261224",
-          7.0
-        ],
-        [
-          "20261223",
-          11.1
-        ],
-        [
-          "20261222",
-          6.1
-        ],
-        [
-          "20261221",
-          9.0
-        ]
-      ],
-      "foreign_buy": 1.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 1.0,
-      "foreign_net_prev": -2.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 1.0,
-      "total_net_prev": -2.0,
-      "main_force_net": 1.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 79.79,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 719946.0,
-      "capital_k": 1339328.0,
-      "eps": 1.22,
-      "fin_period": "2026Q3",
-      "score": 25.8
-    },
-    {
-      "code": "2723",
-      "name": "美食-KY",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 61.3,
-      "change": 0.6,
-      "volume_lots": 270.6,
-      "vol_hist": [
-        [
-          "20261228",
-          128.3
-        ],
-        [
-          "20261224",
-          119.2
-        ],
-        [
-          "20261223",
-          147.1
-        ],
-        [
-          "20261222",
-          99.1
-        ],
-        [
-          "20261221",
-          112.0
-        ]
-      ],
-      "foreign_buy": 167.2,
-      "foreign_sell": 90.0,
-      "foreign_net": 77.2,
-      "foreign_net_prev": -79.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 77.2,
-      "total_net_prev": -79.0,
-      "main_force_net": 77.2,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 61.35,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 960441.0,
-      "capital_k": 1800000.0,
-      "eps": 1.11,
-      "fin_period": "2026Q3",
-      "score": 25.2
+      "score": 27.5
     },
     {
       "code": "2536",
@@ -8882,7 +8708,65 @@
       "capital_k": 3328087.0,
       "eps": -0.17,
       "fin_period": "2026Q3",
-      "score": 25.1
+      "score": 26.0
+    },
+    {
+      "code": "2243",
+      "name": "宏旭-KY",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 26.65,
+      "change": 1.55,
+      "volume_lots": 158.2,
+      "vol_hist": [
+        [
+          "20261228",
+          73.7
+        ],
+        [
+          "20261224",
+          193.8
+        ],
+        [
+          "20261223",
+          60.1
+        ],
+        [
+          "20261222",
+          126.7
+        ],
+        [
+          "20261221",
+          138.8
+        ]
+      ],
+      "foreign_buy": 70.0,
+      "foreign_sell": 48.0,
+      "foreign_net": 22.0,
+      "foreign_net_prev": -29.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 22.0,
+      "total_net_prev": -29.0,
+      "main_force_net": 22.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 52.44,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 765142.0,
+      "capital_k": 773736.0,
+      "eps": -0.16,
+      "fin_period": "2026Q3",
+      "score": 26.0
     },
     {
       "code": "2501",
@@ -8940,7 +8824,7 @@
       "capital_k": 11595611.0,
       "eps": 1.45,
       "fin_period": "2026Q3",
-      "score": 24.0
+      "score": 25.0
     },
     {
       "code": "4542",
@@ -8998,7 +8882,65 @@
       "capital_k": 357829.0,
       "eps": 0.81,
       "fin_period": "2026Q3",
-      "score": 23.8
+      "score": 24.6
+    },
+    {
+      "code": "6464",
+      "name": "台數科",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 74.8,
+      "change": -0.1,
+      "volume_lots": 5.1,
+      "vol_hist": [
+        [
+          "20261228",
+          9.0
+        ],
+        [
+          "20261224",
+          7.0
+        ],
+        [
+          "20261223",
+          11.1
+        ],
+        [
+          "20261222",
+          6.1
+        ],
+        [
+          "20261221",
+          9.0
+        ]
+      ],
+      "foreign_buy": 1.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 1.0,
+      "foreign_net_prev": -2.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 1.0,
+      "total_net_prev": -2.0,
+      "main_force_net": 1.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 79.79,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 719946.0,
+      "capital_k": 1339328.0,
+      "eps": 1.22,
+      "fin_period": "2026Q3",
+      "score": 24.6
     },
     {
       "code": "6997",
@@ -9056,11 +8998,11 @@
       "capital_k": 221005.0,
       "eps": 1.3,
       "fin_period": "2026Q3",
-      "score": 23.5
+      "score": 24.4
     },
     {
-      "code": "1438",
-      "name": "三地開發",
+      "code": "2723",
+      "name": "美食-KY",
       "market": "tse",
       "conds": {
         "c1": false,
@@ -9070,51 +9012,51 @@
         "c5": false
       },
       "passed": 2,
-      "close": 20.0,
-      "change": 0.1,
-      "volume_lots": 3.1,
+      "close": 61.3,
+      "change": 0.6,
+      "volume_lots": 270.6,
       "vol_hist": [
         [
           "20261228",
-          6.9
+          128.3
         ],
         [
           "20261224",
-          12.1
+          119.2
         ],
         [
           "20261223",
-          8.1
+          147.1
         ],
         [
           "20261222",
-          9.3
+          99.1
         ],
         [
           "20261221",
-          14.2
+          112.0
         ]
       ],
-      "foreign_buy": 1.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 1.0,
-      "foreign_net_prev": 0.9,
+      "foreign_buy": 167.2,
+      "foreign_sell": 90.0,
+      "foreign_net": 77.2,
+      "foreign_net_prev": -79.0,
       "trust_buy": 0.0,
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": 1.0,
-      "total_net_prev": 0.9,
-      "main_force_net": 1.0,
+      "total_net": 77.2,
+      "total_net_prev": -79.0,
+      "main_force_net": 77.2,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 80.2,
+      "big_holder_pct": 61.35,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 1621430.0,
-      "capital_k": 1201022.0,
-      "eps": 0.58,
+      "contract_liab_k": 960441.0,
+      "capital_k": 1800000.0,
+      "eps": 1.11,
       "fin_period": "2026Q3",
-      "score": 23.1
+      "score": 24.1
     },
     {
       "code": "6294",
@@ -9172,12 +9114,12 @@
       "capital_k": 260471.0,
       "eps": -0.31,
       "fin_period": "2026Q3",
-      "score": 22.8
+      "score": 24.1
     },
     {
-      "code": "6763",
-      "name": "綠界科技*",
-      "market": "otc",
+      "code": "1438",
+      "name": "三地開發",
+      "market": "tse",
       "conds": {
         "c1": false,
         "c2": false,
@@ -9186,51 +9128,51 @@
         "c5": false
       },
       "passed": 2,
-      "close": 37.4,
-      "change": 1.45,
-      "volume_lots": 851.0,
+      "close": 20.0,
+      "change": 0.1,
+      "volume_lots": 3.1,
       "vol_hist": [
         [
           "20261228",
-          2241.0
+          6.9
         ],
         [
           "20261224",
-          788.0
+          12.1
         ],
         [
           "20261223",
-          748.0
+          8.1
         ],
         [
           "20261222",
-          469.0
+          9.3
         ],
         [
           "20261221",
-          233.0
+          14.2
         ]
       ],
-      "foreign_buy": 0.0,
+      "foreign_buy": 1.0,
       "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
+      "foreign_net": 1.0,
+      "foreign_net_prev": 0.9,
       "trust_buy": 0.0,
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": 10.0,
-      "total_net_prev": -514.5,
-      "main_force_net": 10.0,
+      "total_net": 1.0,
+      "total_net_prev": 0.9,
+      "main_force_net": 1.0,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 57.3,
+      "big_holder_pct": 80.2,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 144980.0,
-      "capital_k": 184039.0,
-      "eps": 0.64,
+      "contract_liab_k": 1621430.0,
+      "capital_k": 1201022.0,
+      "eps": 0.58,
       "fin_period": "2026Q3",
-      "score": 22.5
+      "score": 24.0
     },
     {
       "code": "4138",
@@ -9288,7 +9230,7 @@
       "capital_k": 399300.0,
       "eps": 0.9,
       "fin_period": "2026Q3",
-      "score": 22.5
+      "score": 23.4
     },
     {
       "code": "6214",
@@ -9345,6 +9287,64 @@
       "contract_liab_k": 3250685.0,
       "capital_k": 2722431.0,
       "eps": 1.23,
+      "fin_period": "2026Q3",
+      "score": 22.9
+    },
+    {
+      "code": "6763",
+      "name": "綠界科技*",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 37.4,
+      "change": 1.45,
+      "volume_lots": 851.0,
+      "vol_hist": [
+        [
+          "20261228",
+          2241.0
+        ],
+        [
+          "20261224",
+          788.0
+        ],
+        [
+          "20261223",
+          748.0
+        ],
+        [
+          "20261222",
+          469.0
+        ],
+        [
+          "20261221",
+          233.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 10.0,
+      "total_net_prev": -514.5,
+      "main_force_net": 10.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 57.3,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 144980.0,
+      "capital_k": 184039.0,
+      "eps": 0.64,
       "fin_period": "2026Q3",
       "score": 22.1
     },
@@ -9404,7 +9404,7 @@
       "capital_k": 3153260.0,
       "eps": 1.34,
       "fin_period": "2026Q3",
-      "score": 21.3
+      "score": 22.0
     },
     {
       "code": "9926",
@@ -9462,123 +9462,7 @@
       "capital_k": 1795041.0,
       "eps": 0.94,
       "fin_period": "2026Q3",
-      "score": 21.1
-    },
-    {
-      "code": "7799",
-      "name": "禾榮科",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 486.0,
-      "change": 7.0,
-      "volume_lots": 259.8,
-      "vol_hist": [
-        [
-          "20261228",
-          476.9
-        ],
-        [
-          "20261224",
-          481.3
-        ],
-        [
-          "20261223",
-          1135.1
-        ],
-        [
-          "20261222",
-          600.7
-        ],
-        [
-          "20261221",
-          596.6
-        ]
-      ],
-      "foreign_buy": 106.1,
-      "foreign_sell": 76.5,
-      "foreign_net": 29.6,
-      "foreign_net_prev": -122.6,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 29.6,
-      "total_net_prev": -117.6,
-      "main_force_net": 29.6,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 70.34,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 914526.0,
-      "capital_k": 1597385.0,
-      "eps": -0.74,
-      "fin_period": "2026Q3",
-      "score": 20.8
-    },
-    {
-      "code": "2739",
-      "name": "寒舍",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 30.4,
-      "change": 0.0,
-      "volume_lots": 22.4,
-      "vol_hist": [
-        [
-          "20261228",
-          27.3
-        ],
-        [
-          "20261224",
-          16.3
-        ],
-        [
-          "20261223",
-          22.5
-        ],
-        [
-          "20261222",
-          20.5
-        ],
-        [
-          "20261221",
-          36.3
-        ]
-      ],
-      "foreign_buy": 5.0,
-      "foreign_sell": 4.0,
-      "foreign_net": 1.0,
-      "foreign_net_prev": -15.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 1.0,
-      "total_net_prev": -15.0,
-      "main_force_net": 1.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 68.93,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 487547.0,
-      "capital_k": 915260.0,
-      "eps": -0.15,
-      "fin_period": "2026Q3",
-      "score": 20.2
+      "score": 21.9
     },
     {
       "code": "6757",
@@ -9636,7 +9520,7 @@
       "capital_k": 4595300.0,
       "eps": 1.41,
       "fin_period": "2026Q3",
-      "score": 19.9
+      "score": 20.5
     },
     {
       "code": "6221",
@@ -9693,6 +9577,122 @@
       "contract_liab_k": 1801206.0,
       "capital_k": 1686152.0,
       "eps": 0.43,
+      "fin_period": "2026Q3",
+      "score": 19.7
+    },
+    {
+      "code": "7799",
+      "name": "禾榮科",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 486.0,
+      "change": 7.0,
+      "volume_lots": 259.8,
+      "vol_hist": [
+        [
+          "20261228",
+          476.9
+        ],
+        [
+          "20261224",
+          481.3
+        ],
+        [
+          "20261223",
+          1135.1
+        ],
+        [
+          "20261222",
+          600.7
+        ],
+        [
+          "20261221",
+          596.6
+        ]
+      ],
+      "foreign_buy": 106.1,
+      "foreign_sell": 76.5,
+      "foreign_net": 29.6,
+      "foreign_net_prev": -122.6,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 29.6,
+      "total_net_prev": -117.6,
+      "main_force_net": 29.6,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 70.34,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 914526.0,
+      "capital_k": 1597385.0,
+      "eps": -0.74,
+      "fin_period": "2026Q3",
+      "score": 19.7
+    },
+    {
+      "code": "2739",
+      "name": "寒舍",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 30.4,
+      "change": 0.0,
+      "volume_lots": 22.4,
+      "vol_hist": [
+        [
+          "20261228",
+          27.3
+        ],
+        [
+          "20261224",
+          16.3
+        ],
+        [
+          "20261223",
+          22.5
+        ],
+        [
+          "20261222",
+          20.5
+        ],
+        [
+          "20261221",
+          36.3
+        ]
+      ],
+      "foreign_buy": 5.0,
+      "foreign_sell": 4.0,
+      "foreign_net": 1.0,
+      "foreign_net_prev": -15.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 1.0,
+      "total_net_prev": -15.0,
+      "main_force_net": 1.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 68.93,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 487547.0,
+      "capital_k": 915260.0,
+      "eps": -0.15,
       "fin_period": "2026Q3",
       "score": 19.2
     },
@@ -9752,7 +9752,7 @@
       "capital_k": 21530835.0,
       "eps": 1.38,
       "fin_period": "2026Q3",
-      "score": 18.2
+      "score": 18.8
     },
     {
       "code": "3628",
@@ -9810,7 +9810,7 @@
       "capital_k": 450000.0,
       "eps": 1.25,
       "fin_period": "2026Q3",
-      "score": 17.9
+      "score": 18.3
     },
     {
       "code": "2471",
@@ -9868,7 +9868,7 @@
       "capital_k": 472539.0,
       "eps": 1.47,
       "fin_period": "2026Q3",
-      "score": 17.4
+      "score": 17.8
     },
     {
       "code": "6887",
@@ -9926,65 +9926,7 @@
       "capital_k": 742055.0,
       "eps": -0.35,
       "fin_period": "2026Q3",
-      "score": 16.9
-    },
-    {
-      "code": "2356",
-      "name": "英業達",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 41.5,
-      "change": 0.85,
-      "volume_lots": 8657.2,
-      "vol_hist": [
-        [
-          "20261228",
-          15019.4
-        ],
-        [
-          "20261224",
-          4795.8
-        ],
-        [
-          "20261223",
-          7075.6
-        ],
-        [
-          "20261222",
-          6224.6
-        ],
-        [
-          "20261221",
-          7600.6
-        ]
-      ],
-      "foreign_buy": 2391.6,
-      "foreign_sell": 5224.3,
-      "foreign_net": -2832.6,
-      "foreign_net_prev": -6756.6,
-      "trust_buy": 3177.0,
-      "trust_sell": 26.0,
-      "trust_net": 3151.0,
-      "trust_net_prev": 7691.1,
-      "total_net": 570.7,
-      "total_net_prev": 1111.7,
-      "main_force_net": 570.7,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 69.9,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 29789356.0,
-      "capital_k": 35874751.0,
-      "eps": 0.71,
-      "fin_period": "2026Q3",
-      "score": 15.5
+      "score": 17.8
     },
     {
       "code": "3489",
@@ -10042,11 +9984,11 @@
       "capital_k": 904522.0,
       "eps": 0.01,
       "fin_period": "2026Q3",
-      "score": 15.5
+      "score": 16.1
     },
     {
-      "code": "2618",
-      "name": "長榮航",
+      "code": "2356",
+      "name": "英業達",
       "market": "tse",
       "conds": {
         "c1": false,
@@ -10056,51 +9998,51 @@
         "c5": false
       },
       "passed": 2,
-      "close": 46.0,
-      "change": 0.1,
-      "volume_lots": 11966.5,
+      "close": 41.5,
+      "change": 0.85,
+      "volume_lots": 8657.2,
       "vol_hist": [
         [
           "20261228",
-          28164.8
+          15019.4
         ],
         [
           "20261224",
-          42699.0
+          4795.8
         ],
         [
           "20261223",
-          42187.5
+          7075.6
         ],
         [
           "20261222",
-          46192.1
+          6224.6
         ],
         [
           "20261221",
-          78110.6
+          7600.6
         ]
       ],
-      "foreign_buy": 8059.9,
-      "foreign_sell": 6790.3,
-      "foreign_net": 1269.6,
-      "foreign_net_prev": 13979.4,
-      "trust_buy": 591.0,
-      "trust_sell": 3013.0,
-      "trust_net": -2422.0,
-      "trust_net_prev": -17598.0,
-      "total_net": -1050.8,
-      "total_net_prev": -3382.4,
-      "main_force_net": -1050.8,
+      "foreign_buy": 2391.6,
+      "foreign_sell": 5224.3,
+      "foreign_net": -2832.6,
+      "foreign_net_prev": -6756.6,
+      "trust_buy": 3177.0,
+      "trust_sell": 26.0,
+      "trust_net": 3151.0,
+      "trust_net_prev": 7691.1,
+      "total_net": 570.7,
+      "total_net_prev": 1111.7,
+      "main_force_net": 570.7,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 83.18,
+      "big_holder_pct": 69.9,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 34938323.0,
-      "capital_k": 54004443.0,
-      "eps": 1.26,
+      "contract_liab_k": 29789356.0,
+      "capital_k": 35874751.0,
+      "eps": 0.71,
       "fin_period": "2026Q3",
-      "score": 14.8
+      "score": 16.0
     },
     {
       "code": "6186",
@@ -10158,7 +10100,65 @@
       "capital_k": 2269076.0,
       "eps": -0.21,
       "fin_period": "2026Q3",
-      "score": 14.6
+      "score": 15.3
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 46.0,
+      "change": 0.1,
+      "volume_lots": 11966.5,
+      "vol_hist": [
+        [
+          "20261228",
+          28164.8
+        ],
+        [
+          "20261224",
+          42699.0
+        ],
+        [
+          "20261223",
+          42187.5
+        ],
+        [
+          "20261222",
+          46192.1
+        ],
+        [
+          "20261221",
+          78110.6
+        ]
+      ],
+      "foreign_buy": 8059.9,
+      "foreign_sell": 6790.3,
+      "foreign_net": 1269.6,
+      "foreign_net_prev": 13979.4,
+      "trust_buy": 591.0,
+      "trust_sell": 3013.0,
+      "trust_net": -2422.0,
+      "trust_net_prev": -17598.0,
+      "total_net": -1050.8,
+      "total_net_prev": -3382.4,
+      "main_force_net": -1050.8,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 83.18,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 34938323.0,
+      "capital_k": 54004443.0,
+      "eps": 1.26,
+      "fin_period": "2026Q3",
+      "score": 15.2
     },
     {
       "code": "5547",
@@ -10216,65 +10216,7 @@
       "capital_k": 510000.0,
       "eps": 0.94,
       "fin_period": "2026Q3",
-      "score": 14.1
-    },
-    {
-      "code": "8487",
-      "name": "愛爾達-創",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 58.2,
-      "change": 0.4,
-      "volume_lots": 13.2,
-      "vol_hist": [
-        [
-          "20261228",
-          3.3
-        ],
-        [
-          "20261224",
-          24.3
-        ],
-        [
-          "20261223",
-          20.0
-        ],
-        [
-          "20261222",
-          21.2
-        ],
-        [
-          "20261221",
-          10.3
-        ]
-      ],
-      "foreign_buy": 1.0,
-      "foreign_sell": 1.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -4.0,
-      "total_net_prev": -0.1,
-      "main_force_net": -4.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 46.17,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 156641.0,
-      "capital_k": 265350.0,
-      "eps": 1.15,
-      "fin_period": "2026Q3",
-      "score": 13.5
+      "score": 14.7
     },
     {
       "code": "8070",
@@ -10332,7 +10274,65 @@
       "capital_k": 725648.0,
       "eps": 0.95,
       "fin_period": "2026Q3",
-      "score": 13.5
+      "score": 14.0
+    },
+    {
+      "code": "8487",
+      "name": "愛爾達-創",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 58.2,
+      "change": 0.4,
+      "volume_lots": 13.2,
+      "vol_hist": [
+        [
+          "20261228",
+          3.3
+        ],
+        [
+          "20261224",
+          24.3
+        ],
+        [
+          "20261223",
+          20.0
+        ],
+        [
+          "20261222",
+          21.2
+        ],
+        [
+          "20261221",
+          10.3
+        ]
+      ],
+      "foreign_buy": 1.0,
+      "foreign_sell": 1.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -4.0,
+      "total_net_prev": -0.1,
+      "main_force_net": -4.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 46.17,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 156641.0,
+      "capital_k": 265350.0,
+      "eps": 1.15,
+      "fin_period": "2026Q3",
+      "score": 13.9
     },
     {
       "code": "6961",
@@ -10390,7 +10390,7 @@
       "capital_k": 268340.0,
       "eps": 0.61,
       "fin_period": "2026Q3",
-      "score": 13.2
+      "score": 13.7
     },
     {
       "code": "3508",
@@ -10448,7 +10448,7 @@
       "capital_k": 1112527.0,
       "eps": -0.34,
       "fin_period": "2026Q3",
-      "score": 13.1
+      "score": 13.5
     },
     {
       "code": "2704",
@@ -10506,123 +10506,7 @@
       "capital_k": 3669234.0,
       "eps": 0.28,
       "fin_period": "2026Q3",
-      "score": 12.9
-    },
-    {
-      "code": "8426",
-      "name": "紅木-KY",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 24.05,
-      "change": 0.05,
-      "volume_lots": 10.0,
-      "vol_hist": [
-        [
-          "20261228",
-          17.0
-        ],
-        [
-          "20261224",
-          7.0
-        ],
-        [
-          "20261223",
-          41.0
-        ],
-        [
-          "20261222",
-          29.0
-        ],
-        [
-          "20261221",
-          72.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 0.0,
-      "total_net_prev": 0.0,
-      "main_force_net": 0.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 70.26,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 278564.0,
-      "capital_k": 502425.0,
-      "eps": 1.07,
-      "fin_period": "2026Q3",
-      "score": 12.6
-    },
-    {
-      "code": "6474",
-      "name": "華豫寧",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 34.0,
-      "change": 0.05,
-      "volume_lots": 8.0,
-      "vol_hist": [
-        [
-          "20261228",
-          0
-        ],
-        [
-          "20261224",
-          11.0
-        ],
-        [
-          "20261223",
-          2.0
-        ],
-        [
-          "20261222",
-          7.0
-        ],
-        [
-          "20261221",
-          18.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -4.0,
-      "total_net_prev": 0.0,
-      "main_force_net": -4.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 46.51,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 279189.0,
-      "capital_k": 525262.0,
-      "eps": 1.14,
-      "fin_period": "2026Q3",
-      "score": 12.6
+      "score": 13.5
     },
     {
       "code": "3266",
@@ -10680,11 +10564,11 @@
       "capital_k": 3523143.0,
       "eps": 0.18,
       "fin_period": "2026Q3",
-      "score": 12.6
+      "score": 13.2
     },
     {
-      "code": "7767",
-      "name": "仁大資訊",
+      "code": "8426",
+      "name": "紅木-KY",
       "market": "otc",
       "conds": {
         "c1": false,
@@ -10694,29 +10578,29 @@
         "c5": false
       },
       "passed": 2,
-      "close": 85.5,
-      "change": 7.7,
-      "volume_lots": 5891.0,
+      "close": 24.05,
+      "change": 0.05,
+      "volume_lots": 10.0,
       "vol_hist": [
         [
           "20261228",
-          2669.0
+          17.0
         ],
         [
           "20261224",
-          6594.0
+          7.0
         ],
         [
           "20261223",
-          10646.0
+          41.0
         ],
         [
           "20261222",
-          10481.0
+          29.0
         ],
         [
           "20261221",
-          10334.0
+          72.0
         ]
       ],
       "foreign_buy": 0.0,
@@ -10727,18 +10611,76 @@
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": 23.1,
-      "total_net_prev": 427.3,
-      "main_force_net": 23.1,
+      "total_net": 0.0,
+      "total_net_prev": 0.0,
+      "main_force_net": 0.0,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 43.56,
+      "big_holder_pct": 70.26,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 160096.0,
-      "capital_k": 301000.0,
-      "eps": 1.03,
+      "contract_liab_k": 278564.0,
+      "capital_k": 502425.0,
+      "eps": 1.07,
       "fin_period": "2026Q3",
-      "score": 12.2
+      "score": 13.0
+    },
+    {
+      "code": "6474",
+      "name": "華豫寧",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 34.0,
+      "change": 0.05,
+      "volume_lots": 8.0,
+      "vol_hist": [
+        [
+          "20261228",
+          0
+        ],
+        [
+          "20261224",
+          11.0
+        ],
+        [
+          "20261223",
+          2.0
+        ],
+        [
+          "20261222",
+          7.0
+        ],
+        [
+          "20261221",
+          18.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -4.0,
+      "total_net_prev": 0.0,
+      "main_force_net": -4.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 46.51,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 279189.0,
+      "capital_k": 525262.0,
+      "eps": 1.14,
+      "fin_period": "2026Q3",
+      "score": 13.0
     },
     {
       "code": "6725",
@@ -10796,7 +10738,65 @@
       "capital_k": 371300.0,
       "eps": null,
       "fin_period": "2026Q3",
-      "score": 12.2
+      "score": 12.9
+    },
+    {
+      "code": "7767",
+      "name": "仁大資訊",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 85.5,
+      "change": 7.7,
+      "volume_lots": 5891.0,
+      "vol_hist": [
+        [
+          "20261228",
+          2669.0
+        ],
+        [
+          "20261224",
+          6594.0
+        ],
+        [
+          "20261223",
+          10646.0
+        ],
+        [
+          "20261222",
+          10481.0
+        ],
+        [
+          "20261221",
+          10334.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 23.1,
+      "total_net_prev": 427.3,
+      "main_force_net": 23.1,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 43.56,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 160096.0,
+      "capital_k": 301000.0,
+      "eps": 1.03,
+      "fin_period": "2026Q3",
+      "score": 12.5
     },
     {
       "code": "3558",
@@ -10854,65 +10854,7 @@
       "capital_k": 590609.0,
       "eps": 0.95,
       "fin_period": "2026Q3",
-      "score": 11.9
-    },
-    {
-      "code": "3285",
-      "name": "微端",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 46.0,
-      "change": 0.5,
-      "volume_lots": 305.0,
-      "vol_hist": [
-        [
-          "20261228",
-          443.0
-        ],
-        [
-          "20261224",
-          674.0
-        ],
-        [
-          "20261223",
-          1038.0
-        ],
-        [
-          "20261222",
-          643.0
-        ],
-        [
-          "20261221",
-          433.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 25.6,
-      "total_net_prev": 56.6,
-      "main_force_net": 25.6,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 54.2,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 259247.0,
-      "capital_k": 427353.0,
-      "eps": 0.6,
-      "fin_period": "2026Q3",
-      "score": 11.7
+      "score": 12.5
     },
     {
       "code": "2903",
@@ -10970,181 +10912,7 @@
       "capital_k": 14169406.0,
       "eps": 0.42,
       "fin_period": "2026Q3",
-      "score": 11.7
-    },
-    {
-      "code": "2610",
-      "name": "華航",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 20.65,
-      "change": -0.1,
-      "volume_lots": 14980.2,
-      "vol_hist": [
-        [
-          "20261228",
-          18326.5
-        ],
-        [
-          "20261224",
-          16938.0
-        ],
-        [
-          "20261223",
-          18572.3
-        ],
-        [
-          "20261222",
-          15216.2
-        ],
-        [
-          "20261221",
-          31436.0
-        ]
-      ],
-      "foreign_buy": 2756.0,
-      "foreign_sell": 12467.3,
-      "foreign_net": -9711.3,
-      "foreign_net_prev": -7640.7,
-      "trust_buy": 728.0,
-      "trust_sell": 24.0,
-      "trust_net": 704.0,
-      "trust_net_prev": 1850.0,
-      "total_net": -8740.6,
-      "total_net_prev": -5667.7,
-      "main_force_net": -8740.6,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 75.23,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 36440689.0,
-      "capital_k": 61449886.0,
-      "eps": 0.72,
-      "fin_period": "2026Q3",
-      "score": 11.6
-    },
-    {
-      "code": "8489",
-      "name": "三貝德",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 20.65,
-      "change": -0.25,
-      "volume_lots": 6.0,
-      "vol_hist": [
-        [
-          "20261228",
-          8.0
-        ],
-        [
-          "20261224",
-          13.0
-        ],
-        [
-          "20261223",
-          30.0
-        ],
-        [
-          "20261222",
-          26.0
-        ],
-        [
-          "20261221",
-          24.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 0.0,
-      "total_net_prev": 1.0,
-      "main_force_net": 0.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 46.03,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 346294.0,
-      "capital_k": 599491.0,
-      "eps": 0.7,
-      "fin_period": "2026Q3",
-      "score": 11.3
-    },
-    {
-      "code": "5521",
-      "name": "工信",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 11.3,
-      "change": 0.1,
-      "volume_lots": 683.9,
-      "vol_hist": [
-        [
-          "20261228",
-          1137.1
-        ],
-        [
-          "20261224",
-          668.4
-        ],
-        [
-          "20261223",
-          1277.3
-        ],
-        [
-          "20261222",
-          2275.9
-        ],
-        [
-          "20261221",
-          3134.7
-        ]
-      ],
-      "foreign_buy": 205.9,
-      "foreign_sell": 245.0,
-      "foreign_net": -39.1,
-      "foreign_net_prev": -365.5,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -37.1,
-      "total_net_prev": -369.5,
-      "main_force_net": -37.1,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 59.08,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 3494956.0,
-      "capital_k": 4922802.0,
-      "eps": 0.26,
-      "fin_period": "2026Q3",
-      "score": 11.2
+      "score": 12.2
     },
     {
       "code": "2537",
@@ -11202,11 +10970,11 @@
       "capital_k": 3005579.0,
       "eps": 0.13,
       "fin_period": "2026Q3",
-      "score": 11.2
+      "score": 12.1
     },
     {
-      "code": "6604",
-      "name": "儒億",
+      "code": "3285",
+      "name": "微端",
       "market": "otc",
       "conds": {
         "c1": false,
@@ -11216,29 +10984,29 @@
         "c5": false
       },
       "passed": 2,
-      "close": 23.1,
-      "change": 0.3,
-      "volume_lots": 20.0,
+      "close": 46.0,
+      "change": 0.5,
+      "volume_lots": 305.0,
       "vol_hist": [
         [
           "20261228",
-          13.0
+          443.0
         ],
         [
           "20261224",
-          14.0
+          674.0
         ],
         [
           "20261223",
-          8.0
+          1038.0
         ],
         [
           "20261222",
-          16.0
+          643.0
         ],
         [
           "20261221",
-          13.0
+          433.0
         ]
       ],
       "foreign_buy": 0.0,
@@ -11249,18 +11017,192 @@
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": -3.0,
-      "total_net_prev": -4.0,
-      "main_force_net": -3.0,
+      "total_net": 25.6,
+      "total_net_prev": 56.6,
+      "main_force_net": 25.6,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 67.86,
+      "big_holder_pct": 54.2,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 273787.0,
-      "capital_k": 451782.0,
-      "eps": 0.53,
+      "contract_liab_k": 259247.0,
+      "capital_k": 427353.0,
+      "eps": 0.6,
       "fin_period": "2026Q3",
-      "score": 11.0
+      "score": 12.0
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 20.65,
+      "change": -0.1,
+      "volume_lots": 14980.2,
+      "vol_hist": [
+        [
+          "20261228",
+          18326.5
+        ],
+        [
+          "20261224",
+          16938.0
+        ],
+        [
+          "20261223",
+          18572.3
+        ],
+        [
+          "20261222",
+          15216.2
+        ],
+        [
+          "20261221",
+          31436.0
+        ]
+      ],
+      "foreign_buy": 2756.0,
+      "foreign_sell": 12467.3,
+      "foreign_net": -9711.3,
+      "foreign_net_prev": -7640.7,
+      "trust_buy": 728.0,
+      "trust_sell": 24.0,
+      "trust_net": 704.0,
+      "trust_net_prev": 1850.0,
+      "total_net": -8740.6,
+      "total_net_prev": -5667.7,
+      "main_force_net": -8740.6,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 75.23,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 36440689.0,
+      "capital_k": 61449886.0,
+      "eps": 0.72,
+      "fin_period": "2026Q3",
+      "score": 12.0
+    },
+    {
+      "code": "8489",
+      "name": "三貝德",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 20.65,
+      "change": -0.25,
+      "volume_lots": 6.0,
+      "vol_hist": [
+        [
+          "20261228",
+          8.0
+        ],
+        [
+          "20261224",
+          13.0
+        ],
+        [
+          "20261223",
+          30.0
+        ],
+        [
+          "20261222",
+          26.0
+        ],
+        [
+          "20261221",
+          24.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 0.0,
+      "total_net_prev": 1.0,
+      "main_force_net": 0.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 46.03,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 346294.0,
+      "capital_k": 599491.0,
+      "eps": 0.7,
+      "fin_period": "2026Q3",
+      "score": 11.7
+    },
+    {
+      "code": "5521",
+      "name": "工信",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 11.3,
+      "change": 0.1,
+      "volume_lots": 683.9,
+      "vol_hist": [
+        [
+          "20261228",
+          1137.1
+        ],
+        [
+          "20261224",
+          668.4
+        ],
+        [
+          "20261223",
+          1277.3
+        ],
+        [
+          "20261222",
+          2275.9
+        ],
+        [
+          "20261221",
+          3134.7
+        ]
+      ],
+      "foreign_buy": 205.9,
+      "foreign_sell": 245.0,
+      "foreign_net": -39.1,
+      "foreign_net_prev": -365.5,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -37.1,
+      "total_net_prev": -369.5,
+      "main_force_net": -37.1,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 59.08,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 3494956.0,
+      "capital_k": 4922802.0,
+      "eps": 0.26,
+      "fin_period": "2026Q3",
+      "score": 11.7
     },
     {
       "code": "3379",
@@ -11318,69 +11260,11 @@
       "capital_k": 380417.0,
       "eps": 0.02,
       "fin_period": "2026Q3",
-      "score": 11.0
+      "score": 11.6
     },
     {
-      "code": "5203",
-      "name": "訊連",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 64.3,
-      "change": 3.8,
-      "volume_lots": 812.3,
-      "vol_hist": [
-        [
-          "20261228",
-          1242.4
-        ],
-        [
-          "20261224",
-          4868.6
-        ],
-        [
-          "20261223",
-          4541.1
-        ],
-        [
-          "20261222",
-          1623.1
-        ],
-        [
-          "20261221",
-          1510.7
-        ]
-      ],
-      "foreign_buy": 564.7,
-      "foreign_sell": 193.3,
-      "foreign_net": 371.3,
-      "foreign_net_prev": 304.9,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 375.3,
-      "total_net_prev": 301.9,
-      "main_force_net": 375.3,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 33.22,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 421192.0,
-      "capital_k": 773426.0,
-      "eps": 0.27,
-      "fin_period": "2026Q3",
-      "score": 10.5
-    },
-    {
-      "code": "4563",
-      "name": "百德",
+      "code": "6604",
+      "name": "儒億",
       "market": "otc",
       "conds": {
         "c1": false,
@@ -11390,29 +11274,29 @@
         "c5": false
       },
       "passed": 2,
-      "close": 50.8,
-      "change": 1.55,
-      "volume_lots": 71.0,
+      "close": 23.1,
+      "change": 0.3,
+      "volume_lots": 20.0,
       "vol_hist": [
         [
           "20261228",
-          223.0
+          13.0
         ],
         [
           "20261224",
-          102.0
+          14.0
         ],
         [
           "20261223",
-          351.0
+          8.0
         ],
         [
           "20261222",
-          243.0
+          16.0
         ],
         [
           "20261221",
-          648.0
+          13.0
         ]
       ],
       "foreign_buy": 0.0,
@@ -11423,18 +11307,18 @@
       "trust_sell": 0.0,
       "trust_net": 0.0,
       "trust_net_prev": 0.0,
-      "total_net": 9.0,
-      "total_net_prev": 45.1,
-      "main_force_net": 9.0,
+      "total_net": -3.0,
+      "total_net_prev": -4.0,
+      "main_force_net": -3.0,
       "main_force_src": "以法人合計替代",
-      "big_holder_pct": 49.6,
+      "big_holder_pct": 67.86,
       "big_holder_chg": null,
       "transfer_general_lots": 0.0,
-      "contract_liab_k": 324293.0,
-      "capital_k": 549500.0,
-      "eps": 0.41,
+      "contract_liab_k": 273787.0,
+      "capital_k": 451782.0,
+      "eps": 0.53,
       "fin_period": "2026Q3",
-      "score": 10.4
+      "score": 11.4
     },
     {
       "code": "6706",
@@ -11492,7 +11376,123 @@
       "capital_k": 785494.0,
       "eps": -0.22,
       "fin_period": "2026Q3",
-      "score": 10.3
+      "score": 11.0
+    },
+    {
+      "code": "4563",
+      "name": "百德",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 50.8,
+      "change": 1.55,
+      "volume_lots": 71.0,
+      "vol_hist": [
+        [
+          "20261228",
+          223.0
+        ],
+        [
+          "20261224",
+          102.0
+        ],
+        [
+          "20261223",
+          351.0
+        ],
+        [
+          "20261222",
+          243.0
+        ],
+        [
+          "20261221",
+          648.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 9.0,
+      "total_net_prev": 45.1,
+      "main_force_net": 9.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 49.6,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 324293.0,
+      "capital_k": 549500.0,
+      "eps": 0.41,
+      "fin_period": "2026Q3",
+      "score": 10.8
+    },
+    {
+      "code": "5203",
+      "name": "訊連",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 64.3,
+      "change": 3.8,
+      "volume_lots": 812.3,
+      "vol_hist": [
+        [
+          "20261228",
+          1242.4
+        ],
+        [
+          "20261224",
+          4868.6
+        ],
+        [
+          "20261223",
+          4541.1
+        ],
+        [
+          "20261222",
+          1623.1
+        ],
+        [
+          "20261221",
+          1510.7
+        ]
+      ],
+      "foreign_buy": 564.7,
+      "foreign_sell": 193.3,
+      "foreign_net": 371.3,
+      "foreign_net_prev": 304.9,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 375.3,
+      "total_net_prev": 301.9,
+      "main_force_net": 375.3,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 33.22,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 421192.0,
+      "capital_k": 773426.0,
+      "eps": 0.27,
+      "fin_period": "2026Q3",
+      "score": 10.7
     },
     {
       "code": "6195",
@@ -11550,413 +11550,7 @@
       "capital_k": 501930.0,
       "eps": 0.13,
       "fin_period": "2026Q3",
-      "score": 10.2
-    },
-    {
-      "code": "6869",
-      "name": "雲豹能源",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 58.8,
-      "change": 2.6,
-      "volume_lots": 304.0,
-      "vol_hist": [
-        [
-          "20261228",
-          191.0
-        ],
-        [
-          "20261224",
-          187.0
-        ],
-        [
-          "20261223",
-          149.0
-        ],
-        [
-          "20261222",
-          185.4
-        ],
-        [
-          "20261221",
-          261.0
-        ]
-      ],
-      "foreign_buy": 204.5,
-      "foreign_sell": 41.1,
-      "foreign_net": 163.4,
-      "foreign_net_prev": 84.9,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 159.3,
-      "total_net_prev": 87.0,
-      "main_force_net": 159.3,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 46.99,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 705614.0,
-      "capital_k": 1378300.0,
-      "eps": -0.42,
-      "fin_period": "2026Q3",
-      "score": 9.6
-    },
-    {
-      "code": "2734",
-      "name": "易飛網",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 13.1,
-      "change": 0.05,
-      "volume_lots": 26.0,
-      "vol_hist": [
-        [
-          "20261228",
-          14.0
-        ],
-        [
-          "20261224",
-          22.0
-        ],
-        [
-          "20261223",
-          46.0
-        ],
-        [
-          "20261222",
-          12.0
-        ],
-        [
-          "20261221",
-          7.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 8.0,
-      "total_net_prev": 3.0,
-      "main_force_net": 8.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 33.51,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 295990.0,
-      "capital_k": 572598.0,
-      "eps": -0.01,
-      "fin_period": "2026Q3",
-      "score": 9.6
-    },
-    {
-      "code": "4744",
-      "name": "皇將",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 34.55,
-      "change": 0.85,
-      "volume_lots": 2395.0,
-      "vol_hist": [
-        [
-          "20261228",
-          563.0
-        ],
-        [
-          "20261224",
-          737.0
-        ],
-        [
-          "20261223",
-          438.0
-        ],
-        [
-          "20261222",
-          576.0
-        ],
-        [
-          "20261221",
-          1112.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -158.0,
-      "total_net_prev": -30.0,
-      "main_force_net": -158.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 38.51,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 363521.0,
-      "capital_k": 569485.0,
-      "eps": -0.56,
-      "fin_period": "2026Q3",
-      "score": 9.0
-    },
-    {
-      "code": "5324",
-      "name": "士開",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 12.3,
-      "change": 0.1,
-      "volume_lots": 30.0,
-      "vol_hist": [
-        [
-          "20261228",
-          36.0
-        ],
-        [
-          "20261224",
-          38.0
-        ],
-        [
-          "20261223",
-          31.0
-        ],
-        [
-          "20261222",
-          44.0
-        ],
-        [
-          "20261221",
-          117.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -3.0,
-      "total_net_prev": -2.0,
-      "main_force_net": -3.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 77.08,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 1406109.0,
-      "capital_k": 2263791.0,
-      "eps": -0.26,
-      "fin_period": "2026Q3",
-      "score": 8.8
-    },
-    {
-      "code": "4763",
-      "name": "材料*-KY",
-      "market": "tse",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 34.55,
-      "change": 0.3,
-      "volume_lots": 2964.7,
-      "vol_hist": [
-        [
-          "20261228",
-          10553.9
-        ],
-        [
-          "20261224",
-          12538.8
-        ],
-        [
-          "20261223",
-          10225.3
-        ],
-        [
-          "20261222",
-          8598.7
-        ],
-        [
-          "20261221",
-          9301.4
-        ]
-      ],
-      "foreign_buy": 905.1,
-      "foreign_sell": 1419.3,
-      "foreign_net": -514.2,
-      "foreign_net_prev": 3011.5,
-      "trust_buy": 0.0,
-      "trust_sell": 1.0,
-      "trust_net": -1.0,
-      "trust_net_prev": -4096.0,
-      "total_net": -524.4,
-      "total_net_prev": -1076.2,
-      "main_force_net": -524.4,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 55.32,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 613859.0,
-      "capital_k": 989147.0,
-      "eps": null,
-      "fin_period": "2026Q3",
-      "score": 8.8
-    },
-    {
-      "code": "2926",
-      "name": "誠品生活",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 30.45,
-      "change": -0.15,
-      "volume_lots": 1.0,
-      "vol_hist": [
-        [
-          "20261228",
-          1.0
-        ],
-        [
-          "20261224",
-          0
-        ],
-        [
-          "20261223",
-          7.0
-        ],
-        [
-          "20261222",
-          5.0
-        ],
-        [
-          "20261221",
-          6.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": 0.0,
-      "total_net_prev": 0.0,
-      "main_force_net": 0.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 65.37,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 265505.0,
-      "capital_k": 473897.0,
-      "eps": 0.15,
-      "fin_period": "2026Q3",
-      "score": 8.6
-    },
-    {
-      "code": "8917",
-      "name": "欣泰",
-      "market": "otc",
-      "conds": {
-        "c1": false,
-        "c2": false,
-        "c3": true,
-        "c4": true,
-        "c5": false
-      },
-      "passed": 2,
-      "close": 51.1,
-      "change": -0.4,
-      "volume_lots": 48.0,
-      "vol_hist": [
-        [
-          "20261228",
-          87.0
-        ],
-        [
-          "20261224",
-          68.0
-        ],
-        [
-          "20261223",
-          0
-        ],
-        [
-          "20261222",
-          0
-        ],
-        [
-          "20261221",
-          118.0
-        ]
-      ],
-      "foreign_buy": 0.0,
-      "foreign_sell": 0.0,
-      "foreign_net": 0.0,
-      "foreign_net_prev": 0.0,
-      "trust_buy": 0.0,
-      "trust_sell": 0.0,
-      "trust_net": 0.0,
-      "trust_net_prev": 0.0,
-      "total_net": -6.0,
-      "total_net_prev": 1.0,
-      "main_force_net": -6.0,
-      "main_force_src": "以法人合計替代",
-      "big_holder_pct": 66.5,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 1299030.0,
-      "capital_k": 1626524.0,
-      "eps": 0.53,
-      "fin_period": "2026Q3",
-      "score": 8.6
+      "score": 10.7
     },
     {
       "code": "1259",
@@ -12014,7 +11608,413 @@
       "capital_k": 323895.0,
       "eps": 0.66,
       "fin_period": "2026Q3",
-      "score": 8.2
+      "score": 10.1
+    },
+    {
+      "code": "8917",
+      "name": "欣泰",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 51.1,
+      "change": -0.4,
+      "volume_lots": 48.0,
+      "vol_hist": [
+        [
+          "20261228",
+          87.0
+        ],
+        [
+          "20261224",
+          68.0
+        ],
+        [
+          "20261223",
+          0
+        ],
+        [
+          "20261222",
+          0
+        ],
+        [
+          "20261221",
+          118.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -6.0,
+      "total_net_prev": 1.0,
+      "main_force_net": -6.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 66.5,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 1299030.0,
+      "capital_k": 1626524.0,
+      "eps": 0.53,
+      "fin_period": "2026Q3",
+      "score": 9.8
+    },
+    {
+      "code": "6869",
+      "name": "雲豹能源",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 58.8,
+      "change": 2.6,
+      "volume_lots": 304.0,
+      "vol_hist": [
+        [
+          "20261228",
+          191.0
+        ],
+        [
+          "20261224",
+          187.0
+        ],
+        [
+          "20261223",
+          149.0
+        ],
+        [
+          "20261222",
+          185.4
+        ],
+        [
+          "20261221",
+          261.0
+        ]
+      ],
+      "foreign_buy": 204.5,
+      "foreign_sell": 41.1,
+      "foreign_net": 163.4,
+      "foreign_net_prev": 84.9,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 159.3,
+      "total_net_prev": 87.0,
+      "main_force_net": 159.3,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 46.99,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 705614.0,
+      "capital_k": 1378300.0,
+      "eps": -0.42,
+      "fin_period": "2026Q3",
+      "score": 9.7
+    },
+    {
+      "code": "2734",
+      "name": "易飛網",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 13.1,
+      "change": 0.05,
+      "volume_lots": 26.0,
+      "vol_hist": [
+        [
+          "20261228",
+          14.0
+        ],
+        [
+          "20261224",
+          22.0
+        ],
+        [
+          "20261223",
+          46.0
+        ],
+        [
+          "20261222",
+          12.0
+        ],
+        [
+          "20261221",
+          7.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 8.0,
+      "total_net_prev": 3.0,
+      "main_force_net": 8.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 33.51,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 295990.0,
+      "capital_k": 572598.0,
+      "eps": -0.01,
+      "fin_period": "2026Q3",
+      "score": 9.7
+    },
+    {
+      "code": "4744",
+      "name": "皇將",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 34.55,
+      "change": 0.85,
+      "volume_lots": 2395.0,
+      "vol_hist": [
+        [
+          "20261228",
+          563.0
+        ],
+        [
+          "20261224",
+          737.0
+        ],
+        [
+          "20261223",
+          438.0
+        ],
+        [
+          "20261222",
+          576.0
+        ],
+        [
+          "20261221",
+          1112.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -158.0,
+      "total_net_prev": -30.0,
+      "main_force_net": -158.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 38.51,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 363521.0,
+      "capital_k": 569485.0,
+      "eps": -0.56,
+      "fin_period": "2026Q3",
+      "score": 9.5
+    },
+    {
+      "code": "5324",
+      "name": "士開",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 12.3,
+      "change": 0.1,
+      "volume_lots": 30.0,
+      "vol_hist": [
+        [
+          "20261228",
+          36.0
+        ],
+        [
+          "20261224",
+          38.0
+        ],
+        [
+          "20261223",
+          31.0
+        ],
+        [
+          "20261222",
+          44.0
+        ],
+        [
+          "20261221",
+          117.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": -3.0,
+      "total_net_prev": -2.0,
+      "main_force_net": -3.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 77.08,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 1406109.0,
+      "capital_k": 2263791.0,
+      "eps": -0.26,
+      "fin_period": "2026Q3",
+      "score": 9.3
+    },
+    {
+      "code": "4763",
+      "name": "材料*-KY",
+      "market": "tse",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 34.55,
+      "change": 0.3,
+      "volume_lots": 2964.7,
+      "vol_hist": [
+        [
+          "20261228",
+          10553.9
+        ],
+        [
+          "20261224",
+          12538.8
+        ],
+        [
+          "20261223",
+          10225.3
+        ],
+        [
+          "20261222",
+          8598.7
+        ],
+        [
+          "20261221",
+          9301.4
+        ]
+      ],
+      "foreign_buy": 905.1,
+      "foreign_sell": 1419.3,
+      "foreign_net": -514.2,
+      "foreign_net_prev": 3011.5,
+      "trust_buy": 0.0,
+      "trust_sell": 1.0,
+      "trust_net": -1.0,
+      "trust_net_prev": -4096.0,
+      "total_net": -524.4,
+      "total_net_prev": -1076.2,
+      "main_force_net": -524.4,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 55.32,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 613859.0,
+      "capital_k": 989147.0,
+      "eps": null,
+      "fin_period": "2026Q3",
+      "score": 9.3
+    },
+    {
+      "code": "2926",
+      "name": "誠品生活",
+      "market": "otc",
+      "conds": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": false
+      },
+      "passed": 2,
+      "close": 30.45,
+      "change": -0.15,
+      "volume_lots": 1.0,
+      "vol_hist": [
+        [
+          "20261228",
+          1.0
+        ],
+        [
+          "20261224",
+          0
+        ],
+        [
+          "20261223",
+          7.0
+        ],
+        [
+          "20261222",
+          5.0
+        ],
+        [
+          "20261221",
+          6.0
+        ]
+      ],
+      "foreign_buy": 0.0,
+      "foreign_sell": 0.0,
+      "foreign_net": 0.0,
+      "foreign_net_prev": 0.0,
+      "trust_buy": 0.0,
+      "trust_sell": 0.0,
+      "trust_net": 0.0,
+      "trust_net_prev": 0.0,
+      "total_net": 0.0,
+      "total_net_prev": 0.0,
+      "main_force_net": 0.0,
+      "main_force_src": "以法人合計替代",
+      "big_holder_pct": 65.37,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 265505.0,
+      "capital_k": 473897.0,
+      "eps": 0.15,
+      "fin_period": "2026Q3",
+      "score": 9.0
     },
     {
       "code": "4907",
@@ -12072,7 +12072,7 @@
       "capital_k": 1181458.0,
       "eps": 0.06,
       "fin_period": "2026Q3",
-      "score": 7.9
+      "score": 8.3
     },
     {
       "code": "8443",
@@ -12130,7 +12130,7 @@
       "capital_k": 668000.0,
       "eps": -0.83,
       "fin_period": "2026Q3",
-      "score": 7.9
+      "score": 8.3
     },
     {
       "code": "8472",
@@ -12188,7 +12188,7 @@
       "capital_k": 177358.0,
       "eps": -0.24,
       "fin_period": "2026Q3",
-      "score": 7.8
+      "score": 8.2
     },
     {
       "code": "5213",
@@ -12246,7 +12246,7 @@
       "capital_k": 7621490.0,
       "eps": -0.24,
       "fin_period": "2026Q3",
-      "score": 7.3
+      "score": 7.8
     },
     {
       "code": "3687",
@@ -12304,7 +12304,7 @@
       "capital_k": 301241.0,
       "eps": 0.51,
       "fin_period": "2026Q3",
-      "score": 6.0
+      "score": 7.0
     },
     {
       "code": "2427",
@@ -12362,7 +12362,7 @@
       "capital_k": 1979996.0,
       "eps": -0.92,
       "fin_period": "2026Q3",
-      "score": 1.2
+      "score": 2.4
     },
     {
       "code": "2520",
@@ -12420,7 +12420,7 @@
       "capital_k": 6094871.0,
       "eps": 0.67,
       "fin_period": "2026Q3",
-      "score": -0.8
+      "score": 1.5
     },
     {
       "code": "2408",
@@ -12478,7 +12478,7 @@
       "capital_k": 34502059.0,
       "eps": 25.4,
       "fin_period": "2026Q3",
-      "score": 53.1
+      "score": 51.3
     },
     {
       "code": "2379",
@@ -12536,7 +12536,7 @@
       "capital_k": 5155126.0,
       "eps": 8.05,
       "fin_period": "2026Q3",
-      "score": 50.1
+      "score": 48.0
     },
     {
       "code": "2337",
@@ -12594,7 +12594,7 @@
       "capital_k": 19862609.0,
       "eps": 5.52,
       "fin_period": "2026Q3",
-      "score": 37.6
+      "score": 35.7
     },
     {
       "code": "2317",
@@ -12652,7 +12652,7 @@
       "capital_k": 140757465.0,
       "eps": 5.51,
       "fin_period": "2026Q3",
-      "score": 37.4
+      "score": 35.4
     },
     {
       "code": "6670",
@@ -12710,65 +12710,7 @@
       "capital_k": 1393870.0,
       "eps": 4.69,
       "fin_period": "2026Q3",
-      "score": 31.6
-    },
-    {
-      "code": "6206",
-      "name": "飛捷",
-      "market": "tse",
-      "conds": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "c4": false,
-        "c5": true
-      },
-      "passed": 4,
-      "close": 130.5,
-      "change": 3.5,
-      "volume_lots": 1299.9,
-      "vol_hist": [
-        [
-          "20261228",
-          1388.0
-        ],
-        [
-          "20261224",
-          609.7
-        ],
-        [
-          "20261223",
-          710.1
-        ],
-        [
-          "20261222",
-          1053.8
-        ],
-        [
-          "20261221",
-          4201.6
-        ]
-      ],
-      "foreign_buy": 536.9,
-      "foreign_sell": 276.2,
-      "foreign_net": 260.7,
-      "foreign_net_prev": -213.4,
-      "trust_buy": 2.2,
-      "trust_sell": 0.0,
-      "trust_net": 2.2,
-      "trust_net_prev": 0.9,
-      "total_net": 450.2,
-      "total_net_prev": -42.5,
-      "main_force_net": 6977.0,
-      "main_force_src": "券商分點(富邦)",
-      "big_holder_pct": 44.73,
-      "big_holder_chg": null,
-      "transfer_general_lots": 0.0,
-      "contract_liab_k": 134714.0,
-      "capital_k": 1430623.0,
-      "eps": 2.72,
-      "fin_period": "2026Q3",
-      "score": 26.2
+      "score": 30.1
     },
     {
       "code": "8114",
@@ -12826,7 +12768,65 @@
       "capital_k": 1079439.0,
       "eps": 3.47,
       "fin_period": "2026Q3",
-      "score": 25.7
+      "score": 25.1
+    },
+    {
+      "code": "6206",
+      "name": "飛捷",
+      "market": "tse",
+      "conds": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "c4": false,
+        "c5": true
+      },
+      "passed": 4,
+      "close": 130.5,
+      "change": 3.5,
+      "volume_lots": 1299.9,
+      "vol_hist": [
+        [
+          "20261228",
+          1388.0
+        ],
+        [
+          "20261224",
+          609.7
+        ],
+        [
+          "20261223",
+          710.1
+        ],
+        [
+          "20261222",
+          1053.8
+        ],
+        [
+          "20261221",
+          4201.6
+        ]
+      ],
+      "foreign_buy": 536.9,
+      "foreign_sell": 276.2,
+      "foreign_net": 260.7,
+      "foreign_net_prev": -213.4,
+      "trust_buy": 2.2,
+      "trust_sell": 0.0,
+      "trust_net": 2.2,
+      "trust_net_prev": 0.9,
+      "total_net": 450.2,
+      "total_net_prev": -42.5,
+      "main_force_net": 6977.0,
+      "main_force_src": "券商分點(富邦)",
+      "big_holder_pct": 44.73,
+      "big_holder_chg": null,
+      "transfer_general_lots": 0.0,
+      "contract_liab_k": 134714.0,
+      "capital_k": 1430623.0,
+      "eps": 2.72,
+      "fin_period": "2026Q3",
+      "score": 24.6
     },
     {
       "code": "2313",
@@ -12884,7 +12884,7 @@
       "capital_k": 12338206.0,
       "eps": 1.8,
       "fin_period": "2026Q3",
-      "score": 20.8
+      "score": 19.1
     },
     {
       "code": "1301",
@@ -12942,7 +12942,7 @@
       "capital_k": 63657408.0,
       "eps": 0.9,
       "fin_period": "2026Q3",
-      "score": 16.8
+      "score": 15.3
     },
     {
       "code": "1326",
@@ -13000,7 +13000,7 @@
       "capital_k": 58611863.0,
       "eps": 0.92,
       "fin_period": "2026Q3",
-      "score": 13.1
+      "score": 12.0
     },
     {
       "code": "3481",
@@ -13058,7 +13058,7 @@
       "capital_k": 79891974.0,
       "eps": 0.96,
       "fin_period": "2026Q3",
-      "score": 9.2
+      "score": 8.5
     },
     {
       "code": "2409",
@@ -13116,7 +13116,7 @@
       "capital_k": 75470990.0,
       "eps": -0.33,
       "fin_period": "2026Q3",
-      "score": 4.2
+      "score": 3.7
     }
   ],
   "message": "符合全部條件 4 檔；法人動能+合約負債達標 0 檔；全市場合約負債達標 210 檔；其他法人動能股 12 檔"
